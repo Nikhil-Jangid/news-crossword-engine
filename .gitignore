@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.venv/
+.DS_Store
+.pytest_cache/
+# full article text is Guardian copyright: re-downloaded, never committed
+data/
+runs/trial*/
