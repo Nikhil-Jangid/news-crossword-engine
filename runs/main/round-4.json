@@ -1,0 +1,856 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-24",
+    "grid": [
+      "##GABRIEL",
+      "#W####R##",
+      "#A####A##",
+      "#LEMMINGS",
+      "#L##O###E",
+      "#ANDERSON",
+      "#C##E###E",
+      "LEGEND##D",
+      "########D"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "GABRIEL",
+        "clue": "Chef whose romantic postcard from Greece is washed away in Emily's final season",
+        "topic": "entertainment",
+        "source": {
+          "title": "Emily in Paris final season review – watching this is an absolute chore",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "IRAN",
+        "clue": "Country at the centre of a war swelling Western oil giants' earnings",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+          "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "answer": "WALLACE",
+        "clue": "Surname of the ex-UK defence chief called before a Russian military court",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "answer": "LEMMINGS",
+        "clue": "Cliff-leaping is a myth, but bad air may force these from snowy shelter",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+          "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 5,
+        "answer": "MOEEN",
+        "clue": "First name of cricketer who, like Hales, failed to overturn an Afghan league ban",
+        "topic": "sports",
+        "source": {
+          "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "answer": "SENEDD",
+        "clue": "Legislature whose Reform members were emailed a list of charities to shun",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+          "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "ANDERSON",
+        "clue": "Player Forest bought from Newcastle for £15m, then sold for a £100m profit",
+        "topic": "sports",
+        "source": {
+          "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+          "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "LEGEND",
+        "clue": "Egot winner whose first stage musical as composer is Imitation of Life",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I needed it for my own healing’: Adrienne Warren and Lynn Nottage reimagine Imitation of Life",
+          "url": "https://www.theguardian.com/stage/2026/dec/24/adrienne-warren-lynn-nottage-imitation-of-life-interview",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENATE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "GABRIEL"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENEDD"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "version": 3,
+    "mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. Choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Avoid little-known surnames and minor details that a reader would skim past.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Test every topic-bucket clue as someone who never read the article. The sports word and the current affairs word should be out of reach for outsiders. If general knowledge or a definition gives the answer, rewrite the clue or change the word.",
+      "Of the two entertainment words, make one a recognisable title or name that an outsider might work out from the clue and letter count, and the other a name known only from the article. Never make both easy or both obscure.",
+      "For topic-bucket words, prefer names, places or titles central to the article. Say what kind of thing the answer is, then clue it by its role in the story. Avoid everyday words, world-famous places, top clubs and iconic characters.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once, and the clued detail should be stated plainly there. Never clue a passing mention.",
+      "Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead.",
+      "Start with a headline word, then alternate headline and topic words. No reader should meet two likely misses in a row, because the least patient one stops after three."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENATE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "GABRIEL"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENEDD"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "4A",
+            "guess": "MIGRANTS"
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "1A",
+            "guess": "GABRIEL"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENEDD"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "7A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "GABRIEL"
+          },
+          {
+            "word": "8A",
+            "guess": "LEGEND"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "WALLACE"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEMMINGS"
+          },
+          {
+            "word": "6D",
+            "guess": "SENEDD"
+          },
+          {
+            "word": "5D",
+            "guess": "MOEEN"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 5.0,
+      "entertainment_fan": 6.67,
+      "current_affairs_fan": 5.33
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": 1,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.67,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 0.92,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.17,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.17
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "GABRIEL",
+        "clue": "Chef whose romantic postcard from Greece is washed away in Emily's final season",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "IRAN",
+        "clue": "Country at the centre of a war swelling Western oil giants' earnings",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "WALLACE",
+        "clue": "Surname of the ex-UK defence chief called before a Russian military court",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEMMINGS",
+        "clue": "Cliff-leaping is a myth, but bad air may force these from snowy shelter",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "MIGRANTS"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MOEEN",
+        "clue": "First name of cricketer who, like Hales, failed to overturn an Afghan league ban",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SENEDD",
+        "clue": "Legislature whose Reform members were emailed a list of charities to shun",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "SENATE"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ANDERSON",
+        "clue": "Player Forest bought from Newcastle for £15m, then sold for a £100m profit",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEGEND",
+        "clue": "Egot winner whose first stage musical as composer is Imitation of Life",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

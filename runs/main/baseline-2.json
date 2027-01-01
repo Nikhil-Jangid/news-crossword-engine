@@ -1,0 +1,845 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-2",
+    "news_date": "2026-12-29",
+    "grid": [
+      "###RELISH",
+      "####D##N#",
+      "###LEBRON",
+      "##D#R##W#",
+      "LEEDS#D##",
+      "##V#O#Y##",
+      "#CONNOLLY",
+      "##N###A##",
+      "######N##"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "RELISH",
+        "clue": "Henderson's condiment, touted by a letter writer as a stocking filler; great enjoyment",
+        "topic": "current_affairs",
+        "source": {
+          "title": "In the wider world beyond the UK, 1975 was also a landmark year",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "EDERSON",
+        "clue": "Goalkeeper with playmaking flair, replaced by Donnarumma and still missed by City fans",
+        "topic": "sports",
+        "source": {
+          "title": "Donnarumma’s yips leave reluctant Maresca with no choice but to act",
+          "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "answer": "SNOW",
+        "clue": "Flaky faller expected to whiten the Highlands and disrupt Scottish travel",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "LEBRON",
+        "clue": "King James of basketball, who recruited Anthony Davis to the Lakers in 2019",
+        "topic": "sports",
+        "source": {
+          "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "answer": "DEVON",
+        "clue": "South-west county that, like neighbouring Cornwall, gained over 100,000 residents from elsewhere in Britain",
+        "topic": "current_affairs",
+        "source": {
+          "title": "London has had biggest exodus of residents among global capitals, says OECD",
+          "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "LEEDS",
+        "clue": "Yorkshire club that hit five at Hull to climb to fourth",
+        "topic": "sports",
+        "source": {
+          "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+          "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 5,
+        "col": 7,
+        "answer": "DYLAN",
+        "clue": "Music great whose \"second coming\" is Cameron Winter, says one album-loving reader",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+          "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "CONNOLLY",
+        "clue": "Billy, the shipyard workmate who starred in McDougall's \"The Elephants' Graveyard\"",
+        "topic": "entertainment",
+        "source": {
+          "title": "Peter McDougall obituary",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/peter-mcdougall-obituary",
+          "published_date": "2026-12-29"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "EDERSON"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": "COHEN"
+          },
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "EDERSON"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7D",
+            "guess": "COHEN"
+          },
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "2D",
+            "guess": "EDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "2D",
+            "guess": "EDERSON"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7D",
+            "guess": "DYLAN"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "8A",
+            "guess": "CONNOLLY"
+          },
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "SNOW"
+          },
+          {
+            "word": "5D",
+            "guess": "DEVON"
+          },
+          {
+            "word": "4A",
+            "guess": "LEBRON"
+          },
+          {
+            "word": "6A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "7D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "RELISH"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.33,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 5.67
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 1.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 0.5
+      },
+      "entertainment": {
+        "sports_fan": 0.17,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.33
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "RELISH",
+        "clue": "Henderson's condiment, touted by a letter writer as a stocking filler; great enjoyment",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "EDERSON",
+        "clue": "Goalkeeper with playmaking flair, replaced by Donnarumma and still missed by City fans",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SNOW",
+        "clue": "Flaky faller expected to whiten the Highlands and disrupt Scottish travel",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEBRON",
+        "clue": "King James of basketball, who recruited Anthony Davis to the Lakers in 2019",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DEVON",
+        "clue": "South-west county that, like neighbouring Cornwall, gained over 100,000 residents from elsewhere in Britain",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEEDS",
+        "clue": "Yorkshire club that hit five at Hull to climb to fourth",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DYLAN",
+        "clue": "Music great whose \"second coming\" is Cameron Winter, says one album-loving reader",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [
+            "COHEN"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CONNOLLY",
+        "clue": "Billy, the shipyard workmate who starred in McDougall's \"The Elephants' Graveyard\"",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

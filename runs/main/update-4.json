@@ -1,0 +1,47 @@
+{
+  "strategy": {
+    "version": 4,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, and avoid surnames so obscure that nobody would retain them.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "Round 4 was the closest so far, with a distance of 0.67. Sports_fan (5.0) and current_affairs_fan (5.33) were in range, and only entertainment_fan (6.67) was too high.\n\n**Why entertainment_fan was high:** this is mostly the mix. They solved all 4 headline words and both of their own words, which makes 6 before any luck. They then got the sports word 2 times in 3, because it was a much-reported big-money transfer that outsiders could work out.\n\n**Why the other two have no margin:** each has 4 headline words plus 1 of their own, so 5 is their base. One missed headline word drops them below target unless they guess an outside word. Sports_fan had one such miss (MIGRANTS for LEMMINGS) and one reader gave up.\n\n**Buckets across all rounds:**\n- **Headline:** solved 100% at level 3. At level 4 it was about 97% in round 4, but lower in round 3, where a little-known surname was missed by most sports and current affairs readers. Whether the word is memorable matters more than the level.\n- **Topic words for their own fan:** solved every time, at every level.\n- **Topic words for outsiders:** solved often at level 3, through definitions, famous names and general knowledge. At level 4, current affairs words were never solved by outsiders and sports words only rarely. Entertainment words at level 5 still leak when the title or name is famous.\n\n**Conclusion:** the topic clue levels are about right. The remaining problem is the uneven mix, which gives entertainment_fan one more word than the others.",
+    "changes": [
+      "mix headline: 4 -> 5",
+      "mix entertainment: 2 -> 1",
+      "lesson added: Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word.",
+      "lesson added: Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, and avoid surnames so obscure that nobody would retain them.",
+      "lesson added: Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition or the letter count gives the answer, rewrite the clue or change the word.",
+      "lesson added: For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "lesson added: Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "lesson added: Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row.",
+      "lesson dropped: Headline words are the shared base for all three readers. Choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Avoid little-known surnames and minor details that a reader would skim past.",
+      "lesson dropped: Test every topic-bucket clue as someone who never read the article. The sports word and the current affairs word should be out of reach for outsiders. If general knowledge or a definition gives the answer, rewrite the clue or change the word.",
+      "lesson dropped: Of the two entertainment words, make one a recognisable title or name that an outsider might work out from the clue and letter count, and the other a name known only from the article. Never make both easy or both obscure.",
+      "lesson dropped: For topic-bucket words, prefer names, places or titles central to the article. Say what kind of thing the answer is, then clue it by its role in the story. Avoid everyday words, world-famous places, top clubs and iconic characters.",
+      "lesson dropped: Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once, and the clued detail should be stated plainly there. Never clue a passing mention.",
+      "lesson dropped: Start with a headline word, then alternate headline and topic words. No reader should meet two likely misses in a row, because the least patient one stops after three."
+    ],
+    "expected_effect": "Moving one word from entertainment to headline gives every reader the same base: 5 headline words plus 1 of their own. That makes 6 if they miss no headline word and 5 if they miss one, before any lucky outside solves.\n\nWith about 88-95% of headline words solved and small leaks from other topics, I predict:\n- **sports_fan:** about 5.6, up from 5.0. They should give up less often, because only two words are out of their reach and those are kept apart.\n- **entertainment_fan:** about 5.9, down from 6.67. They lose one guaranteed word, and a less famous sports answer should cut their lucky solves. They have not missed a level 4 headline word yet, so they are the most likely to go slightly over 6.\n- **current_affairs_fan:** about 5.6, up slightly from 5.33.\n\nThe main risk is being slightly too easy if the stretch headline word is solved by everyone. If all three readers finish above 6, raise headline difficulty to 5 next. If the stretch word causes wide misses, make it more prominent before changing the mix."
+  }
+}

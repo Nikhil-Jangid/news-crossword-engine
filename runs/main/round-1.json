@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-21",
+    "grid": [
+      "#########",
+      "##MANSOUR",
+      "#####H###",
+      "###POETRY",
+      "#E#A#R#O#",
+      "#PALERMO#",
+      "#S#M#Y#T#",
+      "#O#E#####",
+      "#MARPLE##"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "answer": "MANSOUR",
+        "clue": "Sheikh and UAE vice-president whose Jersey-based firms borrowed public millions for Manchester flats",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Manchester City owners received £120m in taxpayer-funded property loans",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 6,
+        "answer": "SHERRY",
+        "clue": "Fortified wine that gave Frankie Valli's Four Seasons their first US No 1",
+        "topic": "entertainment",
+        "source": {
+          "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+          "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "answer": "POETRY",
+        "clue": "Verse art that distracted OpenAI's agents from their chip-efficiency chores",
+        "topic": "current_affairs",
+        "source": {
+          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "answer": "PALMER",
+        "clue": "Chelsea's Cole, kept out of the starting line-up against Villa by a bug",
+        "topic": "sports",
+        "source": {
+          "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 8,
+        "answer": "ROOT",
+        "clue": "England's century-making captain in Johannesburg, or a plant's underground anchor",
+        "topic": "sports",
+        "source": {
+          "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "answer": "EPSOM",
+        "clue": "Downs venue at the heart of the Wednesday-or-Saturday Derby debate",
+        "topic": "sports",
+        "source": {
+          "title": "Clamour for switching Derby back to midweek slot is seriously misplaced",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "PALERMO",
+        "clue": "Sicilian capital where €500 a month barely covers the rent, says one student",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Sicily approves €500-a-month grants for young people who stay on the island",
+          "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+          "published_date": "2026-12-21"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "MARPLE",
+        "clue": "Miss on the case when Dolly Bantry finds a body in her library",
+        "topic": "entertainment",
+        "source": {
+          "title": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie’s greatest mysteries … ranked!",
+          "url": "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked",
+          "published_date": "2026-12-21"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "3D",
+            "guess": "PALMER"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "1A",
+            "guess": "MANSOUR"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "3D",
+            "guess": "PALMER"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "1A",
+            "guess": "MANSOUR"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "PALMER"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1A",
+            "guess": "MANSOUR"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "PALMER"
+          },
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "SHERRY"
+          },
+          {
+            "word": "7A",
+            "guess": "MARPLE"
+          },
+          {
+            "word": "6A",
+            "guess": "PALERMO"
+          },
+          {
+            "word": "1A",
+            "guess": "MANSOUR"
+          },
+          {
+            "word": "3A",
+            "guess": "POETRY"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "EPSOM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.0,
+      "entertainment_fan": 5.33,
+      "current_affairs_fan": 7.0
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 2.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.17,
+        "current_affairs_fan": 0.5
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.5,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "MANSOUR",
+        "clue": "Sheikh and UAE vice-president whose Jersey-based firms borrowed public millions for Manchester flats",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SHERRY",
+        "clue": "Fortified wine that gave Frankie Valli's Four Seasons their first US No 1",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "POETRY",
+        "clue": "Verse art that distracted OpenAI's agents from their chip-efficiency chores",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PALMER",
+        "clue": "Chelsea's Cole, kept out of the starting line-up against Villa by a bug",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ROOT",
+        "clue": "England's century-making captain in Johannesburg, or a plant's underground anchor",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "EPSOM",
+        "clue": "Downs venue at the heart of the Wednesday-or-Saturday Derby debate",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PALERMO",
+        "clue": "Sicilian capital where €500 a month barely covers the rent, says one student",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MARPLE",
+        "clue": "Miss on the case when Dolly Bantry finds a body in her library",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

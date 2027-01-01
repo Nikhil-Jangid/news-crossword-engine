@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-1",
+    "news_date": "2026-12-28",
+    "grid": [
+      "#H##M####",
+      "MANGA##V#",
+      "#W##CAGE#",
+      "QATAR##G#",
+      "#I##OCEAN",
+      "WIGAN##N#",
+      "#########",
+      "#########",
+      "#########"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "HAWAII",
+        "clue": "Island state where Bing Crosby's chart-topping compilation says \"Mele Kalikimaka\"",
+        "topic": "entertainment",
+        "source": {
+          "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+          "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "MACRON",
+        "clue": "French president who went further than Britain, saying the Cuba strike broke international law",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "MANGA",
+        "clue": "Japanese comics, like the shōnen kind, winning over Britain's teenagers",
+        "topic": "entertainment",
+        "source": {
+          "title": "Popularity of Japanese anime and manga surges among British teenagers",
+          "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "VEGAN",
+        "clue": "Like Forest Green Rovers' menus, with meat shown the red card",
+        "topic": "sports",
+        "source": {
+          "title": "Community cathedrals: the transformative potential hiding in our towns and cities",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "answer": "CAGE",
+        "clue": "Illegal fish trap that Red Sea dolphins led a marine scientist to open",
+        "topic": "entertainment",
+        "source": {
+          "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "QATAR",
+        "clue": "Gulf state the Socceroos faced in November, before Popovic's Boxing Day farewell",
+        "topic": "sports",
+        "source": {
+          "title": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for Football Australia",
+          "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 5,
+        "answer": "OCEAN",
+        "clue": "Singer Frank with a bluesy new Christmas song, or a vast blue expanse",
+        "topic": "entertainment",
+        "source": {
+          "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+          "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "WIGAN",
+        "clue": "Greater Manchester borough that's home to Prime Minister Burnham's Makerfield voters",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+          "published_date": "2026-12-28"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "WIGAN"
+          },
+          {
+            "word": "2D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "7A",
+            "guess": "OCEAN"
+          },
+          {
+            "word": "1D",
+            "guess": "HAWAII"
+          },
+          {
+            "word": "6A",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "MANGA"
+          },
+          {
+            "word": "4D",
+            "guess": "VEGAN"
+          },
+          {
+            "word": "5A",
+            "guess": "CAGE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 8.0,
+      "entertainment_fan": 8.0,
+      "current_affairs_fan": 8.0
+    },
+    "official_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 6.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "HAWAII",
+        "clue": "Island state where Bing Crosby's chart-topping compilation says \"Mele Kalikimaka\"",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MACRON",
+        "clue": "French president who went further than Britain, saying the Cuba strike broke international law",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MANGA",
+        "clue": "Japanese comics, like the shōnen kind, winning over Britain's teenagers",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "VEGAN",
+        "clue": "Like Forest Green Rovers' menus, with meat shown the red card",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CAGE",
+        "clue": "Illegal fish trap that Red Sea dolphins led a marine scientist to open",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "QATAR",
+        "clue": "Gulf state the Socceroos faced in November, before Popovic's Boxing Day farewell",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "OCEAN",
+        "clue": "Singer Frank with a bluesy new Christmas song, or a vast blue expanse",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "WIGAN",
+        "clue": "Greater Manchester borough that's home to Prime Minister Burnham's Makerfield voters",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##BITCOIN",
+    "H##N#Y##V",
+    "O##F#C##I",
+    "MCPARLAND",
+    "E##N#O##I",
+    "R##T#N##A",
+    "#ANIME###",
+    "###N#####",
+    "##SOUZA##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BITCOIN",
+      "clue": "Digital asset whose buzz may have fizzled out in 2026, a columnist wondered",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Was 2026 the year that bitcoin ran out of hype?",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "INFANTINO",
+      "clue": "Surname of the football chief promising to itemise the bill for an abandoned venture",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CYCLONE",
+      "clue": "Feared storm type that spared far north Queensland, though downpours still hit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NVIDIA",
+      "clue": "Tech company whose products are at the centre of Singapore's smuggling case against Megaspeed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "HOMER",
+      "clue": "Luxury jewellery brand of the singer who released an untitled Christmas song on Instagram",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MCPARLAND",
+      "clue": "Surname of Northampton's first scrum-half to score a league hat-trick, achieved against Harlequins",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ANIME",
+      "clue": "Japanese export winning over British teenagers, on screen rather than on the page",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SOUZA",
+      "clue": "Surname, after \"de\", of the children's commissioner recommending board games before a ban",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "1A",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "3D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "6A",
+          "guess": "MCPARLAND"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "HOMER"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "3D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1A",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "2D",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BITCOIN"
+        },
+        {
+          "word": "8A",
+          "guess": "SOUZA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "CYCLONE"
+        },
+        {
+          "word": "2D",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

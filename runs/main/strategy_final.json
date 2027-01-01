@@ -1,0 +1,25 @@
+{
+  "version": 5,
+  "mix": {
+    "headline": 5,
+    "sports": 1,
+    "entertainment": 1,
+    "current_affairs": 1
+  },
+  "difficulty": {
+    "headline": 4,
+    "sports": 4,
+    "entertainment": 5,
+    "current_affairs": 4
+  },
+  "lessons": [
+    "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+    "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+    "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+    "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+    "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+    "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+    "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+    "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+  ]
+}

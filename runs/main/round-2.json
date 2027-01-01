@@ -1,0 +1,850 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-22",
+    "grid": [
+      "##HARVARD",
+      "##A#####U",
+      "##K#####D",
+      "##ARSENAL",
+      "####T###E",
+      "###COWBOY",
+      "####K#E##",
+      "##REEVES#",
+      "####S####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "HARVARD",
+        "clue": "University of economist Jason Furman, who says we're \"still really, really early\" with AI",
+        "topic": "current_affairs",
+        "source": {
+          "title": "AI changed work in 2026 – just not how most predicted",
+          "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "HAKA",
+        "clue": "All Blacks' pre-match challenge, faced by Lewis Moody alongside the England team",
+        "topic": "sports",
+        "source": {
+          "title": "Twickenham magic, Wales’s heroics, Red Roses beaten: rugby union’s 15 defining moments of 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "DUDLEY",
+        "clue": "West Midlands borough that gave Jude Bellingham its freedom at an emotional ceremony",
+        "topic": "sports",
+        "source": {
+          "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+          "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "ARSENAL",
+        "clue": "London club that won the 2025-26 Premier League while ranking third for distance covered",
+        "topic": "sports",
+        "source": {
+          "title": "Miles better? The running data that could help Premier League teams go the distance",
+          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 5,
+        "answer": "STOKES",
+        "clue": "Ben, the ex-England captain spending midwinter with Adelaide Strikers",
+        "topic": "sports",
+        "source": {
+          "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 4,
+        "answer": "COWBOY",
+        "clue": "Rodeo rider, or the type of song Bill Frisell includes on In My Dreams",
+        "topic": "entertainment",
+        "source": {
+          "title": "The 10 best jazz albums of 2026",
+          "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 7,
+        "answer": "BEE",
+        "clue": "Insect whose queen arrives late, exquisitely costumed, in The Animals Come to the Table",
+        "topic": "entertainment",
+        "source": {
+          "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
+          "url": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "REEVES",
+        "clue": "Rachel whose two budgets raised taxes to repair the public coffers",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK living standards stagnated in third quarter of year – ONS",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "version": 1,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "For topic-bucket words, check whether someone who never read the article could solve the clue from general knowledge. In each topic, aim for one word outsiders can work out and one that really needs the article.",
+      "For entertainment words, avoid pairing a world-famous title, character or song with its best-known fact. Clue it through a detail reported in today's article instead.",
+      "A surname known only from the story shuts out other readers. Use at most one such name per topic, and make sure the article states the clued detail clearly so that topic's reader can still solve it.",
+      "Well-known places and common words are fair crossover answers for outsiders. Use them as the accessible word in a topic, not for both words.",
+      "Keep headline words solvable by everyone: clue them from what the headline itself says, not from details found only in the article.",
+      "Spread the hard, article-only words through the puzzle and put accessible ones between them, so no reader meets three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "BEE"
+          },
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DUDLEY"
+          },
+          {
+            "word": "7A",
+            "guess": "REEVES"
+          },
+          {
+            "word": "1A",
+            "guess": "HARVARD"
+          },
+          {
+            "word": "5A",
+            "guess": "COWBOY"
+          },
+          {
+            "word": "1D",
+            "guess": "HAKA"
+          },
+          {
+            "word": "3A",
+            "guess": "ARSENAL"
+          },
+          {
+            "word": "4D",
+            "guess": "STOKES"
+          },
+          {
+            "word": "6D",
+            "guess": "BEE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.33,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 8.0
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 4.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 1.0
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "HARVARD",
+        "clue": "University of economist Jason Furman, who says we're \"still really, really early\" with AI",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HAKA",
+        "clue": "All Blacks' pre-match challenge, faced by Lewis Moody alongside the England team",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DUDLEY",
+        "clue": "West Midlands borough that gave Jude Bellingham its freedom at an emotional ceremony",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ARSENAL",
+        "clue": "London club that won the 2025-26 Premier League while ranking third for distance covered",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "STOKES",
+        "clue": "Ben, the ex-England captain spending midwinter with Adelaide Strikers",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "COWBOY",
+        "clue": "Rodeo rider, or the type of song Bill Frisell includes on In My Dreams",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BEE",
+        "clue": "Insect whose queen arrives late, exquisitely costumed, in The Animals Come to the Table",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "REEVES",
+        "clue": "Rachel whose two budgets raised taxes to repair the public coffers",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

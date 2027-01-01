@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-28",
+    "grid": [
+      "##BITCOIN",
+      "H##N#Y##V",
+      "O##F#C##I",
+      "MCPARLAND",
+      "E##N#O##I",
+      "R##T#N##A",
+      "#ANIME###",
+      "###N#####",
+      "##SOUZA##"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "BITCOIN",
+        "clue": "Digital asset whose buzz may have fizzled out in 2026, a columnist wondered",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Was 2026 the year that bitcoin ran out of hype?",
+          "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "INFANTINO",
+        "clue": "Surname of the football chief promising to itemise the bill for an abandoned venture",
+        "topic": "sports",
+        "source": {
+          "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+          "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "CYCLONE",
+        "clue": "Feared storm type that spared far north Queensland, though downpours still hit",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "NVIDIA",
+        "clue": "Tech company whose products are at the centre of Singapore's smuggling case against Megaspeed",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "HOMER",
+        "clue": "Luxury jewellery brand of the singer who released an untitled Christmas song on Instagram",
+        "topic": "entertainment",
+        "source": {
+          "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+          "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "MCPARLAND",
+        "clue": "Surname of Northampton's first scrum-half to score a league hat-trick, achieved against Harlequins",
+        "topic": "sports",
+        "source": {
+          "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "ANIME",
+        "clue": "Japanese export winning over British teenagers, on screen rather than on the page",
+        "topic": "entertainment",
+        "source": {
+          "title": "Popularity of Japanese anime and manga surges among British teenagers",
+          "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "SOUZA",
+        "clue": "Surname, after \"de\", of the children's commissioner recommending board games before a ban",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+          "published_date": "2026-12-28"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "6A",
+            "guess": "MCPARLAND"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "HOMER"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "8A",
+            "guess": "SOUZA"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "6A",
+            "guess": "MCPARLAND"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "HOMER"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "8A",
+            "guess": "SOUZA"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "MCPARLAND"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "5D",
+            "guess": "HOMER"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SOUZA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "MCPARLAND"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "HOMER"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SOUZA"
+          },
+          {
+            "word": "3D",
+            "guess": "CYCLONE"
+          },
+          {
+            "word": "4D",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1A",
+            "guess": "BITCOIN"
+          },
+          {
+            "word": "7A",
+            "guess": "ANIME"
+          },
+          {
+            "word": "2D",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 6.0
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "BITCOIN",
+        "clue": "Digital asset whose buzz may have fizzled out in 2026, a columnist wondered",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "INFANTINO",
+        "clue": "Surname of the football chief promising to itemise the bill for an abandoned venture",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CYCLONE",
+        "clue": "Feared storm type that spared far north Queensland, though downpours still hit",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "NVIDIA",
+        "clue": "Tech company whose products are at the centre of Singapore's smuggling case against Megaspeed",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HOMER",
+        "clue": "Luxury jewellery brand of the singer who released an untitled Christmas song on Instagram",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MCPARLAND",
+        "clue": "Surname of Northampton's first scrum-half to score a league hat-trick, achieved against Harlequins",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ANIME",
+        "clue": "Japanese export winning over British teenagers, on screen rather than on the page",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SOUZA",
+        "clue": "Surname, after \"de\", of the children's commissioner recommending board games before a ban",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

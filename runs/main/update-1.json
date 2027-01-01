@@ -1,0 +1,38 @@
+{
+  "strategy": {
+    "version": 1,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "For topic-bucket words, check whether someone who never read the article could solve the clue from general knowledge. In each topic, aim for one word outsiders can work out and one that really needs the article.",
+      "For entertainment words, avoid pairing a world-famous title, character or song with its best-known fact. Clue it through a detail reported in today's article instead.",
+      "A surname known only from the story shuts out other readers. Use at most one such name per topic, and make sure the article states the clued detail clearly so that topic's reader can still solve it.",
+      "Well-known places and common words are fair crossover answers for outsiders. Use them as the accessible word in a topic, not for both words.",
+      "Keep headline words solvable by everyone: clue them from what the headline itself says, not from details found only in the article.",
+      "Spread the hard, article-only words through the puzzle and put accessible ones between them, so no reader meets three likely misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "Sports_fan and current_affairs_fan are too high at 7.0, while entertainment_fan is on target at 5.33. Headline words were solved by everyone (1.0), as expected, since all readers see the headlines. The main leak is entertainment: both outsiders solved it at 1.0 because the answers were famous names or everyday words whose clues worked from general knowledge alone, so the article gave no advantage. Sports and current affairs separated readers better, with outsiders at 0.17 to 0.5. Within those buckets, outsiders solved the well-known places and missed the surnames that depended on the story. There were no recorded wrong guesses, no one gave up and no words went unreached, so the misses look like missing knowledge rather than misleading clues or early quitting. This is one round with two words per bucket, so bucket rates are noisy and a small targeted change is safer than a broad one.",
+    "changes": [
+      "difficulty entertainment: 3 -> 4",
+      "lesson added: For topic-bucket words, check whether someone who never read the article could solve the clue from general knowledge. In each topic, aim for one word outsiders can work out and one that really needs the article.",
+      "lesson added: For entertainment words, avoid pairing a world-famous title, character or song with its best-known fact. Clue it through a detail reported in today's article instead.",
+      "lesson added: A surname known only from the story shuts out other readers. Use at most one such name per topic, and make sure the article states the clued detail clearly so that topic's reader can still solve it.",
+      "lesson added: Well-known places and common words are fair crossover answers for outsiders. Use them as the accessible word in a topic, not for both words.",
+      "lesson added: Keep headline words solvable by everyone: clue them from what the headline itself says, not from details found only in the article.",
+      "lesson added: Spread the hard, article-only words through the puzzle and put accessible ones between them, so no reader meets three likely misses in a row."
+    ],
+    "expected_effect": "Harder entertainment clues should cut the outsiders' entertainment solve rate from 1.0 to roughly 0.5. That takes sports_fan and current_affairs_fan from 7.0 to about 6.0 each. Entertainment_fan should stay near 5.3, because they read those articles and nothing else gets harder. The main risks are that outsiders still solve famous entertainment answers, leaving them around 6.5, or that entertainment_fan misses a detail-based clue and slips to about 5. Mixing accessible and article-only words in each topic should also keep any reader from reaching their give-up limit."
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-29",
+    "grid": [
+      "HUBS#####",
+      "##A#####L",
+      "##LEEDS#E",
+      "##L##A##O",
+      "##EVERTON",
+      "##T##R##T",
+      "####MOODY",
+      "#####C##N",
+      "#LOOPHOLE"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "HUBS",
+        "clue": "Banking ___ (plural): their power to make up for closed branches is being questioned",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+          "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "BALLET",
+        "clue": "Type of specialist class Emma urges Tony to join in Onwards and Sideways",
+        "topic": "entertainment",
+        "source": {
+          "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "LEONTYNE",
+        "clue": "First name of the world-changing soprano being saluted at 100",
+        "topic": "entertainment",
+        "source": {
+          "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+          "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "LEEDS",
+        "clue": "Football club that climbed to fourth by wrecking Hull's unbeaten home record",
+        "topic": "sports",
+        "source": {
+          "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+          "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 6,
+        "answer": "DARROCH",
+        "clue": "Ex-ambassador to US (surname) who asked if tougher Cuba language justified the risk",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "answer": "EVERTON",
+        "clue": "Improved football club that held Manchester City after Donnarumma was dropped",
+        "topic": "sports",
+        "source": {
+          "title": "Manchester City drop Donnarumma then two points at improved Everton",
+          "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 5,
+        "answer": "MOODY",
+        "clue": "Surname of the injured Warrior sent to Washington alongside Green and Porziņģis",
+        "topic": "sports",
+        "source": {
+          "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+          "published_date": "2026-12-29"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "LOOPHOLE",
+        "clue": "Myki gap thousands of Victorians are using to keep half-price travel in 2027",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027",
+          "published_date": "2026-12-29"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "7A",
+            "guess": "MOODY"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "DARROCH"
+          },
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "7A",
+            "guess": "MOODY"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "DARROCH"
+          },
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "7A",
+            "guess": "MOODY"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "5D",
+            "guess": "DARROCH"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "7A",
+            "guess": "MOODY"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "DARROCH"
+          },
+          {
+            "word": "4A",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "3D",
+            "guess": "LEONTYNE"
+          },
+          {
+            "word": "1A",
+            "guess": "HUBS"
+          },
+          {
+            "word": "8A",
+            "guess": "LOOPHOLE"
+          },
+          {
+            "word": "6A",
+            "guess": "EVERTON"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BALLET"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.0,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 7.0
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 2.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "HUBS",
+        "clue": "Banking ___ (plural): their power to make up for closed branches is being questioned",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BALLET",
+        "clue": "Type of specialist class Emma urges Tony to join in Onwards and Sideways",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEONTYNE",
+        "clue": "First name of the world-changing soprano being saluted at 100",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LEEDS",
+        "clue": "Football club that climbed to fourth by wrecking Hull's unbeaten home record",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DARROCH",
+        "clue": "Ex-ambassador to US (surname) who asked if tougher Cuba language justified the risk",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "EVERTON",
+        "clue": "Improved football club that held Manchester City after Donnarumma was dropped",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MOODY",
+        "clue": "Surname of the injured Warrior sent to Washington alongside Green and Porziņģis",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LOOPHOLE",
+        "clue": "Myki gap thousands of Victorians are using to keep half-price travel in 2027",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#A#######",
+    "#T#M#####",
+    "#KHARKIV#",
+    "#I#D#U##S",
+    "#N#RABADA",
+    "#S#I#R##R",
+    "#O#DRIVER",
+    "#N###C##A",
+    "##STOKE#F"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ATKINSON",
+      "clue": "Surname of the comic returning in a 2027 stage preview featuring Tarantino and McGregor",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rowan Atkinson returns, Quentin Tarantino takes to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
+        "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "MADRID",
+      "clue": "City whose club landed JJ Gabriel, with Manchester United keeping a sell-on clause",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KHARKIV",
+      "clue": "Ukrainian city reportedly struck twice by Russian drones despite the holiday ceasefire",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "KUBRICK",
+      "clue": "Letters lay bare his bitter clash with a war film's writer: director's surname",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SARRAF",
+      "clue": "Surname of the Iranian teacher fired after pupil Pegah Ahangarani displayed her party photos",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "RABADA",
+      "clue": "Seamer's surname: one wicket in Johannesburg, then seven in Centurion for South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "DRIVER",
+      "clue": "Surname of the star whose heist thriller The Day left our reviewer agog",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "STOKE",
+      "clue": "Billionaire-owned club chasing a title but refusing to go up to WSL2: ___ City",
+      "topic": "sports",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STOKE"
+        },
+        {
+          "word": "6A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "4D",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "1D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "3A",
+          "guess": "KHARKIV"
+        },
+        {
+          "word": "2D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "8A",
+          "guess": "STOKE"
+        },
+        {
+          "word": "2D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "4D",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "5D",
+          "guess": "SARRAF"
+        },
+        {
+          "word": "3A",
+          "guess": "KHARKIV"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KHARKIV"
+        },
+        {
+          "word": "8A",
+          "guess": "STOKE"
+        },
+        {
+          "word": "7A",
+          "guess": "DRIVER"
+        },
+        {
+          "word": "2D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "4D",
+          "guess": "KUBRICK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

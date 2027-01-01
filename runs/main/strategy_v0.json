@@ -1,0 +1,16 @@
+{
+  "version": 0,
+  "mix": {
+    "headline": 2,
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "difficulty": {
+    "headline": 3,
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3
+  },
+  "lessons": []
+}

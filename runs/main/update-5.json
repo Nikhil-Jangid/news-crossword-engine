@@ -1,0 +1,41 @@
+{
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "The 5/1/1/1 mix is working as intended. Each reader reliably solves their own topic word (3/3 for every reader in round 5) and almost never solves the other two, so scores depend on the five headline words.\n\nRound 5 averaged sports 4.33, entertainment 5.0 and current affairs 6.0. Only the sports fan was below range, and the main cause was a faulty clue rather than difficulty. The title answer was missed by 7 of 9 attempts, with the person's name given as a wrong guess by all three readers. They remembered the story but could not tell whether a name or a title was wanted. The other title clue also drew a name as a wrong guess. Had the first clue been clear, scores would have been about 5.3, 6.0 and 6.3.\n\nThe sports fan is also the weakest on headlines from other topics (0.67 in rounds 3 and 5, against 0.92 in round 4). Round 5 had no sports headline among its five, while round 4 had one and everyone solved it. The current affairs fan was helped by three current affairs headlines.\n\nRounds 1 and 2 were too easy because general knowledge gave away topic words. Round 3 was too hard because only two words were shared. Neither problem calls for moving away from the present mix. There was one small leak, an entertainment word solved once by the current affairs fan, and nobody gave up in round 5.",
+    "changes": [
+      "lesson added: Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "lesson added: Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "lesson added: Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "lesson added: Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "lesson dropped: Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word.",
+      "lesson dropped: Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, and avoid surnames so obscure that nobody would retain them.",
+      "lesson dropped: Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition or the letter count gives the answer, rewrite the clue or change the word.",
+      "lesson dropped: Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead."
+    ],
+    "expected_effect": "All three readers should land between 5 and 6. Each should solve their own topic word, about 4.4 to 4.8 of the five headline words, and occasionally another topic's word.\n\n- Sports fan: rises from 4.33 to about 5.5, from clear answer forms and at least one sports headline.\n- Entertainment fan: rises from 5.0 to about 5.5. Fixing the ambiguous clue adds most of a word, and a sports stretch word takes some of that back.\n- Current affairs fan: eases from 6.0 to about 5.7, with fewer current affairs headlines and a sports stretch word offsetting the clearer clues.\n\nThe main risk is that clearer clues make all five headline words easy, pushing the entertainment and current affairs fans slightly above 6. If that happens, the next step is a harder stretch word or headline difficulty 5. Giving up should stay rare because topic words are kept apart."
+  }
+}

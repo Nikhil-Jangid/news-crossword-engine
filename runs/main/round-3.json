@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-23",
+    "grid": [
+      "###A#####",
+      "QUENTIN#J",
+      "###G#N##A",
+      "###L#V##G",
+      "#NVIDIA#W",
+      "#I#C#C##A",
+      "#L#ARTHUR",
+      "#E#R#U###",
+      "#SWEPSON#"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "ANGLICARE",
+        "clue": "Organisation whose report counted almost 73,000 Australians on jobseeker for a decade or more",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "QUENTIN",
+        "clue": "Surname of the reader bringing an hour-long Oliver Twist to BBC Four",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 6,
+        "answer": "INVICTUS",
+        "clue": "Film whose making with Eastwood was among Freeman and McCreary's \"most cherished experiences\"",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
+          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "JAGWAR",
+        "clue": "King George runner carrying JP McManus's colours, second to Grey Dawning at Haydock",
+        "topic": "sports",
+        "source": {
+          "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "NVIDIA",
+        "clue": "Company whose AI chips are glutting the secondhand market after buyers' orders were cancelled",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "answer": "NILES",
+        "clue": "Folklorist who built a haunting 1933 carol from Annie Morgan's sung fragment",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+          "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "answer": "ARTHUR",
+        "clue": "Lonely churchgoer invited to Christmas dinner in Reform UK's festive advert",
+        "topic": "current_affairs",
+        "source": {
+          "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "SWEPSON",
+        "clue": "Leg-spinner picked in Adelaide, now rivalling Todd Murphy for a Boxing Day spot",
+        "topic": "sports",
+        "source": {
+          "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "SWEPSON"
+          },
+          {
+            "word": "4D",
+            "guess": "JAGWAR"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": "NILES"
+          },
+          {
+            "word": "2A",
+            "guess": "QUENTIN"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1D",
+            "guess": "INSTITUTE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "ANGLICARE"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": "ARTHUR"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "version": 2,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Test every topic-bucket clue as someone who never read the article. If a definition, famous fact or general knowledge gives the answer, rewrite the clue or change the word. Across the six topic words, allow only one or two that outsiders can probably solve, and never two in the same topic.",
+      "For topic-bucket words, do not add a dictionary definition or a second everyday meaning. Say what kind of thing the answer is (person, place, team, title), then clue it by its role in the article.",
+      "Prefer topic answers that are names, places or titles central to the article but not household names. Avoid everyday words, world-famous places, top clubs and iconic characters, which outsiders get from the letter count and a light hint.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once, and the clued detail should be stated plainly there. Never clue a passing mention.",
+      "Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead.",
+      "For entertainment, choose people, venues or works that matter within today's article and clue them through what it reports. Avoid answers that are common nouns, famous song titles or classic characters.",
+      "Clue headline words from what the headline says, so all readers have a fair chance, but leave out the extra plain definition that makes them automatic.",
+      "Order the words so topics rotate, for example sports, entertainment, headline, current affairs, then repeat. No reader should meet three likely misses in a row, because the least patient one stops after three."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "SWEPSON"
+          },
+          {
+            "word": "4D",
+            "guess": "JAGWAR"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": "NILES"
+          },
+          {
+            "word": "2A",
+            "guess": "QUENTIN"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1D",
+            "guess": "INSTITUTE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "ANGLICARE"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": "ARTHUR"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "SWEPSON"
+          },
+          {
+            "word": "4D",
+            "guess": "JAGWAR"
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": "NILES"
+          },
+          {
+            "word": "2A",
+            "guess": "QUENTIN"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "ANGLICARE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "ARTHUR"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "SWEPSON"
+          },
+          {
+            "word": "4D",
+            "guess": "JAGWAR"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "2A",
+            "guess": "QUENTIN"
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "INSTITUTE"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "NILES"
+          },
+          {
+            "word": "3D",
+            "guess": "INVICTUS"
+          },
+          {
+            "word": "2A",
+            "guess": "QUENTIN"
+          },
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "NVIDIA"
+          },
+          {
+            "word": "1D",
+            "guess": "ANGLICARE"
+          },
+          {
+            "word": "6A",
+            "guess": "ARTHUR"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 3
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 4.33,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 3.67
+    },
+    "official_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 3.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.5
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.5,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.33
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "ANGLICARE",
+        "clue": "Organisation whose report counted almost 73,000 Australians on jobseeker for a decade or more",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "INSTITUTE"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "INSTITUTE"
+          ],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "QUENTIN",
+        "clue": "Surname of the reader bringing an hour-long Oliver Twist to BBC Four",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 1
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "INVICTUS",
+        "clue": "Film whose making with Eastwood was among Freeman and McCreary's \"most cherished experiences\"",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "JAGWAR",
+        "clue": "King George runner carrying JP McManus's colours, second to Grey Dawning at Haydock",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "NVIDIA",
+        "clue": "Company whose AI chips are glutting the secondhand market after buyers' orders were cancelled",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "NILES",
+        "clue": "Folklorist who built a haunting 1933 carol from Annie Morgan's sung fragment",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ARTHUR",
+        "clue": "Lonely churchgoer invited to Christmas dinner in Reform UK's festive advert",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SWEPSON",
+        "clue": "Leg-spinner picked in Adelaide, now rivalling Todd Murphy for a Boxing Day spot",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

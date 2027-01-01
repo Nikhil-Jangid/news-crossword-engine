@@ -1,0 +1,862 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-25",
+    "grid": [
+      "#####POPE",
+      "#P####B#M",
+      "SAVILLS#B",
+      "#S##I#E#A",
+      "#CURTIS#S",
+      "#H##H#S#S",
+      "#KING#I#Y",
+      "#E##O#O##",
+      "####W#N##"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 6,
+        "answer": "POPE",
+        "clue": "His Christmas message mourned the \"darkness of wars\" and sounded an AI alarm",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "OBSESSION",
+        "clue": "It closed the week's seven-film TV guide that opened with Fatherland",
+        "topic": "entertainment",
+        "source": {
+          "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "EMBASSY",
+        "clue": "Alarming US building project in Jerusalem, going up on Palestinian land",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "answer": "PASCHKE",
+        "clue": "Sailor knocked overboard by a spinnaker an hour into the Mackinac Island race",
+        "topic": "sports",
+        "source": {
+          "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "SAVILLS",
+        "clue": "Estate agent forecasting a 1.5% UK house price drop for 2027, unlike Nationwide",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "LITHGOW",
+        "clue": "\"Twinkling\" actor judged a worthy successor to some famous robes in a TV review",
+        "topic": "entertainment",
+        "source": {
+          "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "CURTIS",
+        "clue": "Romcom man whose Christmas Day TV return had a penguin as leading lady",
+        "topic": "entertainment",
+        "source": {
+          "title": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "KING",
+        "clue": "His festive broadcast said technology's \"white heat\" must never eclipse humanity's light",
+        "topic": "current_affairs",
+        "source": {
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "4D",
+            "guess": "PASCHKE"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "6D",
+            "guess": "LITHGOW"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "1A",
+            "guess": "POPE"
+          },
+          {
+            "word": "5A",
+            "guess": "SAVILLS"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 4,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, and avoid surnames so obscure that nobody would retain them.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "4D",
+            "guess": "PASCHKE"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "6D",
+            "guess": "LITHGOW"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "1A",
+            "guess": "POPE"
+          },
+          {
+            "word": "5A",
+            "guess": "SAVILLS"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "PASCHKE"
+          },
+          {
+            "word": "2D",
+            "guess": "CHRISTMAS"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "6D",
+            "guess": "LITHGOW"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "5A",
+            "guess": "SAVILLS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "CHAS"
+          },
+          {
+            "word": "4D",
+            "guess": "PASCHKE"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LEO"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "6D",
+            "guess": "LITHGOW"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "POPE"
+          },
+          {
+            "word": "7A",
+            "guess": "CURTIS"
+          },
+          {
+            "word": "3D",
+            "guess": "EMBASSY"
+          },
+          {
+            "word": "5A",
+            "guess": "SAVILLS"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "2D",
+            "guess": "OBSESSION"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": "LITHGOW"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 4.33,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 6.0
+    },
+    "official_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.67,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 0.8,
+        "current_affairs_fan": 0.93
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.33
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "POPE",
+        "clue": "His Christmas message mourned the \"darkness of wars\" and sounded an AI alarm",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "LEO"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "LEO"
+          ],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "LEO"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "OBSESSION",
+        "clue": "It closed the week's seven-film TV guide that opened with Fatherland",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "CHRISTMAS"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "EMBASSY",
+        "clue": "Alarming US building project in Jerusalem, going up on Palestinian land",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PASCHKE",
+        "clue": "Sailor knocked overboard by a spinnaker an hour into the Mackinac Island race",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SAVILLS",
+        "clue": "Estate agent forecasting a 1.5% UK house price drop for 2027, unlike Nationwide",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LITHGOW",
+        "clue": "\"Twinkling\" actor judged a worthy successor to some famous robes in a TV review",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CURTIS",
+        "clue": "Romcom man whose Christmas Day TV return had a penguin as leading lady",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KING",
+        "clue": "His festive broadcast said technology's \"white heat\" must never eclipse humanity's light",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "CHAS"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-3",
+    "news_date": "2026-12-31",
+    "grid": [
+      "####KYIV#",
+      "####L##I#",
+      "###WOLVES",
+      "##R#P##T#",
+      "#PAYPHONE",
+      "##D##E#A#",
+      "##I##I#M#",
+      "#JOOLS###",
+      "#####T###"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 5,
+        "answer": "KYIV",
+        "clue": "Capital entering another wartime new year with power cuts and a ceasefire running out",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "KLOPP",
+        "clue": "Jürgen, the manager under whom free signing James Milner \"won the lot\" at Liverpool",
+        "topic": "sports",
+        "source": {
+          "title": "Five great Premier League free transfers, from Gullit to Okocha",
+          "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "answer": "VIETNAM",
+        "clue": "War that Gustav Hasford survived, then wrote about, before battling Kubrick over credit",
+        "topic": "entertainment",
+        "source": {
+          "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+          "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "WOLVES",
+        "clue": "Pack animals whose namesake women's team reached WSL2, a step Stoke won't take",
+        "topic": "sports",
+        "source": {
+          "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+          "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "answer": "RADIO",
+        "clue": "Medium whose fourth BBC station would go behind a paywall under Reform's plans",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Reform UK challenged over BBC paywall plans",
+          "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "PAYPHONE",
+        "clue": "Coin-operated caller's friend, now going free across Britain thanks to BT",
+        "topic": "current_affairs",
+        "source": {
+          "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+          "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "HEIST",
+        "clue": "Bank job that goes awry for Luke and Tommy in Minnie Driver's thriller",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+          "published_date": "2026-12-31"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 2,
+        "answer": "JOOLS",
+        "clue": "Hootenanny host at the grand piano, welcoming Mick Hucknall on New Year's Eve",
+        "topic": "entertainment",
+        "source": {
+          "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+          "published_date": "2026-12-31"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "KLOPP"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "7A",
+            "guess": "JOOLS"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "3A",
+            "guess": "PONIES"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "KLOPP"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "7A",
+            "guess": "JOOLS"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "3A",
+            "guess": "PONIES"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "KLOPP"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "JOOLS"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "1A",
+            "guess": "KIEV"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "1A",
+            "guess": "KIEV"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "3A",
+            "guess": "PONIES"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "KLOPP"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "7A",
+            "guess": "JOOLS"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "JOOLS"
+          },
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "VIETNAM"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "3A",
+            "guess": "WOLVES"
+          },
+          {
+            "word": "1A",
+            "guess": "KYIV"
+          },
+          {
+            "word": "5A",
+            "guess": "PAYPHONE"
+          },
+          {
+            "word": "6D",
+            "guess": "HEIST"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.33,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 5.0
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 1.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.33,
+        "current_affairs_fan": 0.17
+      },
+      "entertainment": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.5
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 0.83
+      }
+    },
+    "words": [
+      {
+        "answer": "KYIV",
+        "clue": "Capital entering another wartime new year with power cuts and a ceasefire running out",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "KIEV"
+          ],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "KIEV"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KLOPP",
+        "clue": "Jürgen, the manager under whom free signing James Milner \"won the lot\" at Liverpool",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "VIETNAM",
+        "clue": "War that Gustav Hasford survived, then wrote about, before battling Kubrick over credit",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "WOLVES",
+        "clue": "Pack animals whose namesake women's team reached WSL2, a step Stoke won't take",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [
+            "PONIES"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RADIO",
+        "clue": "Medium whose fourth BBC station would go behind a paywall under Reform's plans",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PAYPHONE",
+        "clue": "Coin-operated caller's friend, now going free across Britain thanks to BT",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HEIST",
+        "clue": "Bank job that goes awry for Luke and Tommy in Minnie Driver's thriller",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "JOOLS",
+        "clue": "Hootenanny host at the grand piano, welcoming Mick Hucknall on New Year's Eve",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "strategy": {
+    "version": 3,
+    "mix": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. Choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Avoid little-known surnames and minor details that a reader would skim past.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Test every topic-bucket clue as someone who never read the article. The sports word and the current affairs word should be out of reach for outsiders. If general knowledge or a definition gives the answer, rewrite the clue or change the word.",
+      "Of the two entertainment words, make one a recognisable title or name that an outsider might work out from the clue and letter count, and the other a name known only from the article. Never make both easy or both obscure.",
+      "For topic-bucket words, prefer names, places or titles central to the article. Say what kind of thing the answer is, then clue it by its role in the story. Avoid everyday words, world-famous places, top clubs and iconic characters.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once, and the clued detail should be stated plainly there. Never clue a passing mention.",
+      "Do not give a first name, nickname or partner name that completes a well-known surname. Describe what the person did in the story instead.",
+      "Start with a headline word, then alternate headline and topic words. No reader should meet two likely misses in a row, because the least patient one stops after three."
+    ]
+  },
+  "why": {
+    "diagnosis": "Each reader almost always solves their own topic's words, so the score depends on two things: how many words belong to other topics, and whether outsiders can get them.\n\nRounds 1 and 2 (levels 3-4) were too easy. Definitions, famous names and everyday words let outsiders solve most topic words, giving averages of 5.3 to 8.\n\nRound 3 (levels 4-5) closed that leak but went too far. Outsiders solved 0% of sports and current affairs words, and 33-50% of entertainment words, mostly through one well-known film title. With four of the eight words outside each reader's topic, the realistic ceiling was about 4, and averages were 3.7 to 4.3. Sports and entertainment fans also gave up, though this cost little because few words went unreached.\n\nHeadline words should be the shared base, but one failed. It asked for a little-known surname that readers had not retained, and it scored 1/3 and 0/3 with non-entertainment fans. The other headline word was solved by everyone.\n\nThe main fault is now the mix, not the clue level. Loosening topic clues would bring back the all-or-nothing swings of rounds 1 and 2. More shared headline words are a steadier way to raise all three readers.",
+    "changes": [
+      "mix headline: 2 -> 4",
+      "mix sports: 2 -> 1",
+      "mix current_affairs: 2 -> 1",
+      "lesson added: Headline words are the shared base for all three readers. Choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Avoid little-known surnames and minor details that a reader would skim past.",
+      "lesson added: Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "lesson added: Test every topic-bucket clue as someone who never read the article. The sports word and the current affairs word should be out of reach for outsiders. If general knowledge or a definition gives the answer, rewrite the clue or change the word.",
+      "lesson added: Of the two entertainment words, make one a recognisable title or name that an outsider might work out from the clue and letter count, and the other a name known only from the article. Never make both easy or both obscure.",
+      "lesson added: For topic-bucket words, prefer names, places or titles central to the article. Say what kind of thing the answer is, then clue it by its role in the story. Avoid everyday words, world-famous places, top clubs and iconic characters.",
+      "lesson added: Start with a headline word, then alternate headline and topic words. No reader should meet two likely misses in a row, because the least patient one stops after three.",
+      "lesson dropped: Test every topic-bucket clue as someone who never read the article. If a definition, famous fact or general knowledge gives the answer, rewrite the clue or change the word. Across the six topic words, allow only one or two that outsiders can probably solve, and never two in the same topic.",
+      "lesson dropped: For topic-bucket words, do not add a dictionary definition or a second everyday meaning. Say what kind of thing the answer is (person, place, team, title), then clue it by its role in the article.",
+      "lesson dropped: Prefer topic answers that are names, places or titles central to the article but not household names. Avoid everyday words, world-famous places, top clubs and iconic characters, which outsiders get from the letter count and a light hint.",
+      "lesson dropped: For entertainment, choose people, venues or works that matter within today's article and clue them through what it reports. Avoid answers that are common nouns, famous song titles or classic characters.",
+      "lesson dropped: Clue headline words from what the headline says, so all readers have a fair chance, but leave out the extra plain definition that makes them automatic.",
+      "lesson dropped: Order the words so topics rotate, for example sports, entertainment, headline, current affairs, then repeat. No reader should meet three likely misses in a row, because the least patient one stops after three."
+    ],
+    "expected_effect": "All three readers should rise from about 4 to between 5 and 6.\n\nThe estimate assumes about 85-95% of headline words solved (3.4-3.8 of 4), nearly all own-topic words solved, outsiders getting about 40% of entertainment words, and outsiders getting close to none of the sports and current affairs words.\n\n- Sports fan: about 3.6 headline + 1 sports + 0.8 entertainment = roughly 5.4.\n- Entertainment fan: about 3.7 headline + 2 entertainment + 0-0.3 from other topics = roughly 5.8. This reader gets the second own-topic word because they have the lowest average across the three rounds.\n- Current affairs fan: about 3.6 headline + 1 current affairs + 0.8 entertainment = roughly 5.4.\n\nGiving up should become rare, because each reader has only two or three outside-topic words and they are separated by headline words.\n\nThe main risks are an outsider-friendly sports or current affairs word pushing the entertainment fan just above 6, or another obscure headline name pulling the other two towards 5. Difficulty stays the same so the effect of the new mix can be read clearly."
+  }
+}
