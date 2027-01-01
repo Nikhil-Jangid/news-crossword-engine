@@ -33,4 +33,4 @@ I think so, since it held on unseen days against the starting strategy on the sa
 - It remembers every headline perfectly. The learned recipe relies on this, so real people would probably score lower.
 - It always solves words from its own topic, and never gets bored or distracted.
 - A model judges what is "general knowledge". In testing, that rule let through more fan-only names than I had aimed for (`runs/rule-check`).
-- Hitting 5 or 6 does not prove a puzzle is fun. Some clues lean on surnames, and real players should test that next.
+- Hitting 5 or 6 does not prove a puzzle is fun. I tried the final puzzles without having read that day's news, and many clues confused me because I had not heard of the people or events. The player always knows the headlines, so it could not show this. Next I would use fewer surnames, add a fair general hint to every clue, and test with real readers.
