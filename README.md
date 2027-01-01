@@ -50,6 +50,8 @@ in something that persona read, or the player classes it as everyday or a househ
 `runs/main/improvement_log.md` is the log written by the code. `comparison.md` compares the starting and
 trained strategies. `puzzles/` holds the three puzzles. The other files keep every play and strategy version.
 
+`runs/extra-days` repeats the comparison on three more unseen days. `WRITEUP.md` has the one-page summary.
+
 `runs/first-run` is an earlier complete run, kept for honesty. Its player used a stricter knowledge rule that rejected
 ordinary words such as DONKEY, so the rule was fixed on trial days and all 5 rounds were run again from the start.
 

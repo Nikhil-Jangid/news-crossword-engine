@@ -1,0 +1,854 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-26",
+    "grid": [
+      "######D##",
+      "####BRINE",
+      "##H#A#O##",
+      "GRUEV#N##",
+      "A#N#U####",
+      "R#T#M####",
+      "CHINA####",
+      "I#N######",
+      "ANGULO###"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "DION",
+        "clue": "First name: 24-year-old whose mum enrolled him on a royal charity's adventure course",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 5,
+        "answer": "BRINE",
+        "clue": "Headline told us to pass this liquid as pickle-juice drinks won Christmas fans",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+          "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "BAVUMA",
+        "clue": "Surname of South Africa's defiant resister as England took charge of second Test",
+        "topic": "sports",
+        "source": {
+          "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "HUNTING",
+        "clue": "Labour MPs fear the clock will beat ministers' ban on this trail activity",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "GRUEV",
+        "clue": "Surname of Leeds player whose comical long-range own goal helped Villa stay unbeaten",
+        "topic": "sports",
+        "source": {
+          "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 1,
+        "answer": "GARCIA",
+        "clue": "Surname: California congressman chided for visiting the Epstein files reading room only twice",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "CHINA",
+        "clue": "Country where births hit a record low in 2025, now pinning hopes on childcare",
+        "topic": "current_affairs",
+        "source": {
+          "title": "China hopes boosting childcare will address looming demographic crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "ANGULO",
+        "clue": "Surname of Sunderland's Ecuador international who scored first in the win at Everton",
+        "topic": "sports",
+        "source": {
+          "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+          "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "6A",
+            "guess": "ANGULO"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "1D",
+            "guess": "DION"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4D",
+            "guess": "GARCIA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "6A",
+            "guess": "ANGULO"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "1D",
+            "guess": "DION"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4D",
+            "guess": "GARCIA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "ANGULO"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "1D",
+            "guess": "DION"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "4D",
+            "guess": "GARCIA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "LIAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "ANGULO"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "1D",
+            "guess": "DION"
+          },
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "CHINA"
+          },
+          {
+            "word": "4D",
+            "guess": "GARCIA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRUEV"
+          },
+          {
+            "word": "2A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "3D",
+            "guess": "HUNTING"
+          },
+          {
+            "word": "2D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 6.0
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "DION",
+        "clue": "First name: 24-year-old whose mum enrolled him on a royal charity's adventure course",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "LIAM"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BRINE",
+        "clue": "Headline told us to pass this liquid as pickle-juice drinks won Christmas fans",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BAVUMA",
+        "clue": "Surname of South Africa's defiant resister as England took charge of second Test",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HUNTING",
+        "clue": "Labour MPs fear the clock will beat ministers' ban on this trail activity",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GRUEV",
+        "clue": "Surname of Leeds player whose comical long-range own goal helped Villa stay unbeaten",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GARCIA",
+        "clue": "Surname: California congressman chided for visiting the Epstein files reading room only twice",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CHINA",
+        "clue": "Country where births hit a record low in 2025, now pinning hopes on childcare",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ANGULO",
+        "clue": "Surname of Sunderland's Ecuador international who scored first in the win at Everton",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

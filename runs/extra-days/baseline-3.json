@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-3",
+    "news_date": "2026-12-30",
+    "grid": [
+      "KNESSET##",
+      "###H###B#",
+      "#CHELSEA#",
+      "#A#E###F#",
+      "#RENAULT#",
+      "#D##S##A#",
+      "#I#CHESS#",
+      "#F##E####",
+      "#F##S####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "KNESSET",
+        "clue": "Parliament where Ahmad Tibi's Joint List sits, having protested to Fifa over chants",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+          "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "SHEEN",
+        "clue": "Michael, the actor hosting a festive House of Games this week",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "BAFTAS",
+        "clue": "Screen awards whose 2026 broadcast sparked outrage over what the BBC cut and kept",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "CHELSEA",
+        "clue": "London club that ran riot at Ipswich, with Caicedo scoring twice",
+        "topic": "sports",
+        "source": {
+          "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+          "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "CARDIFF",
+        "clue": "Welsh capital whose club gave boyhood fan Aaron Ramsey a three-game caretaker spell",
+        "topic": "sports",
+        "source": {
+          "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+          "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "RENAULT",
+        "clue": "French carmaker Luca de Meo steered for five years before his Gucci gaffe",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+          "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 5,
+        "answer": "ASHES",
+        "clue": "Cricket's urn contest, where England's batting collapsed in Brisbane last winter",
+        "topic": "sports",
+        "source": {
+          "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "answer": "CHESS",
+        "clue": "Board game in which Bodhana Sivanandan, 11, just took a world blitz silver",
+        "topic": "sports",
+        "source": {
+          "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+          "published_date": "2026-12-30"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "6D",
+            "guess": "ASHES"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "KNESSET"
+          },
+          {
+            "word": "7A",
+            "guess": "CHESS"
+          },
+          {
+            "word": "5A",
+            "guess": "RENAULT"
+          },
+          {
+            "word": "4A",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4D",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "SHEEN"
+          },
+          {
+            "word": "3D",
+            "guess": "BAFTAS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.33,
+      "entertainment_fan": 6.33,
+      "current_affairs_fan": 7.67
+    },
+    "official_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 8
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 3.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 0.83
+      },
+      "entertainment": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "KNESSET",
+        "clue": "Parliament where Ahmad Tibi's Joint List sits, having protested to Fifa over chants",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SHEEN",
+        "clue": "Michael, the actor hosting a festive House of Games this week",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BAFTAS",
+        "clue": "Screen awards whose 2026 broadcast sparked outrage over what the BBC cut and kept",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CHELSEA",
+        "clue": "London club that ran riot at Ipswich, with Caicedo scoring twice",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CARDIFF",
+        "clue": "Welsh capital whose club gave boyhood fan Aaron Ramsey a three-game caretaker spell",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RENAULT",
+        "clue": "French carmaker Luca de Meo steered for five years before his Gucci gaffe",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ASHES",
+        "clue": "Cricket's urn contest, where England's batting collapsed in Brisbane last winter",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CHESS",
+        "clue": "Board game in which Bodhana Sivanandan, 11, just took a world blitz silver",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

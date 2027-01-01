@@ -1,0 +1,845 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-1",
+    "news_date": "2026-12-26",
+    "grid": [
+      "#BRIGHTON",
+      "#A##L#U##",
+      "#CUBA#S##",
+      "#H##S#C##",
+      "##DENMARK",
+      "####E#N#Y",
+      "##CURRY#L",
+      "########I",
+      "########E"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "BRIGHTON",
+        "clue": "Seaside city whose team sank Fulham 4-0 on Boxing Day to go second",
+        "topic": "sports",
+        "source": {
+          "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+          "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "BACH",
+        "clue": "Well-Tempered Clavier composer, top of Icehouse singer Iva Davies's fantasy dinner guest list",
+        "topic": "entertainment",
+        "source": {
+          "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+          "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "GLASNER",
+        "clue": "Oliver, the Forest boss taking his side to face Pochettino's struggling Manchester United",
+        "topic": "sports",
+        "source": {
+          "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+          "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "TUSCANY",
+        "clue": "Chianti-making Italian region where masked thieves swiped 30,000 bottles from Antinori",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+          "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "CUBA",
+        "clue": "Island nation, home to Guantánamo Bay, that Trump hinted could face military action",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "answer": "DENMARK",
+        "clue": "Nordic country among six polled by YouGov, where most opposed AI's current pace",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 9,
+        "answer": "KYLIE",
+        "clue": "Pop's Ms Minogue, who joined Nick Cave on stage at his Brighton homecoming",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
+          "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 3,
+        "answer": "CURRY",
+        "clue": "Spicy dish, or flanker Ben, who scored twice on his 200th Sale appearance",
+        "topic": "sports",
+        "source": {
+          "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "2D",
+            "guess": "GLASNER"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "2D",
+            "guess": "GLASNER"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "2D",
+            "guess": "GLASNER"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "2D",
+            "guess": "GLASNER"
+          },
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "5A",
+            "guess": "FINLAND"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "BACH"
+          },
+          {
+            "word": "3D",
+            "guess": "TUSCANY"
+          },
+          {
+            "word": "5A",
+            "guess": "DENMARK"
+          },
+          {
+            "word": "1A",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "6D",
+            "guess": "KYLIE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "CURRY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.67,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 7.0
+    },
+    "official_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 3.67,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 0.5
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.83,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "BRIGHTON",
+        "clue": "Seaside city whose team sank Fulham 4-0 on Boxing Day to go second",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BACH",
+        "clue": "Well-Tempered Clavier composer, top of Icehouse singer Iva Davies's fantasy dinner guest list",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GLASNER",
+        "clue": "Oliver, the Forest boss taking his side to face Pochettino's struggling Manchester United",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "TUSCANY",
+        "clue": "Chianti-making Italian region where masked thieves swiped 30,000 bottles from Antinori",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CUBA",
+        "clue": "Island nation, home to Guantánamo Bay, that Trump hinted could face military action",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DENMARK",
+        "clue": "Nordic country among six polled by YouGov, where most opposed AI's current pace",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [
+            "FINLAND"
+          ],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KYLIE",
+        "clue": "Pop's Ms Minogue, who joined Nick Cave on stage at his Brighton homecoming",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CURRY",
+        "clue": "Spicy dish, or flanker Ben, who scored twice on his 200th Sale appearance",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

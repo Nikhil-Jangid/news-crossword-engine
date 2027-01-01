@@ -1,0 +1,854 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-3",
+    "news_date": "2026-12-30",
+    "grid": [
+      "#C###F#C#",
+      "#I#GRIMES",
+      "#N#O#R#N#",
+      "#E#L#E#T#",
+      "#M#D#W#U#",
+      "CASINO#R#",
+      "U##E#R#I#",
+      "B####K#O#",
+      "ANDERSON#"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "CINEMA",
+        "clue": "UK entertainment business set for £1bn takings, though its full recovery is questioned",
+        "topic": "entertainment",
+        "source": {
+          "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+          "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "FIREWORKS",
+        "clue": "They joined rooftops and concerts in a New Year's Eve guide to Australian capitals",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/whats-on-for-new-years-eve-nye-2026-australia-fireworks-concerts-family-kids-transport",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "answer": "CENTURION",
+        "clue": "Cricket venue where England struggled, something they hope not to repeat in the decider",
+        "topic": "sports",
+        "source": {
+          "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 2,
+        "col": 4,
+        "answer": "GRIMES",
+        "clue": "Coventry player (surname) penalised after VAR for wrapping his arms around Kevin Schade's neck",
+        "topic": "sports",
+        "source": {
+          "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+          "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "GOLDIE",
+        "clue": "Music producer's stage name: new OBE who said his late mum would be elated",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "CASINO",
+        "clue": "Northern soul fans' short name for the club where Brut ran down the walls",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+          "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 6,
+        "col": 1,
+        "answer": "CUBA",
+        "clue": "Country attacked by the US, leaving Washington largely alone at the UN security council",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "ANDERSON",
+        "clue": "Surname of the darts player whose vintage showing earned a tie with Ross Smith",
+        "topic": "sports",
+        "source": {
+          "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+          "published_date": "2026-12-30"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "4A",
+            "guess": "GRIMES"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CASINO"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "GOLDIE"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "2D",
+            "guess": "SCHEDULES"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 4,
+      "entertainment": 5,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "Headline words are the shared base for all three readers. For four of the five, choose the main, memorable subject of a headline: a well-known person, company, place or a striking word. Spread the five across topics, with at least one from a sports headline and no more than two from any one topic.",
+      "Make the fifth headline word a stretch: a less obvious but still distinctive word from a headline, which a casual reader might forget. Use only one, preferably from a sports headline, since the sports fan is weakest on other topics' headlines. Avoid surnames so obscure that nobody would retain them.",
+      "Every clue must have one possible answer. Say which form is wanted: surname, first name, job title, country, company or object. If a person could be given by name or by title, signal which one, or choose another word. Difficulty should come from remembering the story, never from guessing the form.",
+      "Clue headline words from what the headline itself says, never from facts found only in the article. Leave out plain dictionary definitions and second everyday meanings, so the reader has to recall the news.",
+      "Each topic has just one word, and only that topic's own reader should get it. Test the clue as someone who never read the article: if general knowledge, a definition, a completed famous name or the letter count gives the answer, rewrite the clue or change the word.",
+      "For topic words, prefer names, places or titles central to the article but not widely famous. Avoid everyday words, world-famous places, top clubs, star names, famous films, iconic characters and big stories that were reported everywhere.",
+      "Keep topic words fair for that topic's own reader: the answer should be prominent in the article, ideally mentioned more than once. Say what kind of thing it is, then clue it by a detail stated plainly there. Never clue a passing mention.",
+      "Start with a memorable headline word and put at least one headline word between topic words. Never place the stretch headline word next to a topic word, because the least patient reader stops after three misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "4A",
+            "guess": "GRIMES"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CASINO"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "GOLDIE"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "2D",
+            "guess": "SCHEDULES"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "4A",
+            "guess": "GRIMES"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "5A",
+            "guess": "CASINO"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "GOLDIE"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4A",
+            "guess": "GRIMES"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "4D",
+            "guess": "GOLDIE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CASINO"
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "2D",
+            "guess": "FIREWORKS"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "GOLDIE"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "3D",
+            "guess": "CENTURION"
+          },
+          {
+            "word": "6A",
+            "guess": "ANDERSON"
+          },
+          {
+            "word": "2D",
+            "guess": "SCHEDULES"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.33,
+      "entertainment_fan": 6.0,
+      "current_affairs_fan": 5.33
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.87
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.33,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "CINEMA",
+        "clue": "UK entertainment business set for £1bn takings, though its full recovery is questioned",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "FIREWORKS",
+        "clue": "They joined rooftops and concerts in a New Year's Eve guide to Australian capitals",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [
+            "SCHEDULES"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CENTURION",
+        "clue": "Cricket venue where England struggled, something they hope not to repeat in the decider",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GRIMES",
+        "clue": "Coventry player (surname) penalised after VAR for wrapping his arms around Kevin Schade's neck",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GOLDIE",
+        "clue": "Music producer's stage name: new OBE who said his late mum would be elated",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CASINO",
+        "clue": "Northern soul fans' short name for the club where Brut ran down the walls",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 5,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CUBA",
+        "clue": "Country attacked by the US, leaving Washington largely alone at the UN security council",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ANDERSON",
+        "clue": "Surname of the darts player whose vintage showing earned a tie with Ross Smith",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-2",
+    "news_date": "2026-12-27",
+    "grid": [
+      "#########",
+      "#R#####P#",
+      "#A###KHAN",
+      "#S#R#H#L#",
+      "#H#OBAMA#",
+      "#F#O#W#C#",
+      "#O#THAMES",
+      "#R###J###",
+      "#DHAKA###"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "answer": "RASHFORD",
+        "clue": "Wythenshawe-born forward whose dipping finish off the post sealed Manchester United's win over Forest",
+        "topic": "sports",
+        "source": {
+          "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+          "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "PALACE",
+        "clue": "Crystal ___, London club whose late Disasi header denied Arsenal; or a royal residence",
+        "topic": "sports",
+        "source": {
+          "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+          "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 6,
+        "answer": "KHAN",
+        "clue": "Bollywood idol Shah Rukh, whose film \"King\" lost a fight scene after protests",
+        "topic": "entertainment",
+        "source": {
+          "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+          "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 6,
+        "answer": "KHAWAJA",
+        "clue": "Usman, the cricketer whose book reignited the sandpapergate inferno",
+        "topic": "sports",
+        "source": {
+          "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "answer": "ROOT",
+        "clue": "England's Joe, whose 46 was the top order's best; or a plant's underground part",
+        "topic": "sports",
+        "source": {
+          "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "answer": "OBAMA",
+        "clue": "Former US president Barack, whose cameo couldn't save Larry David's historical sketch show",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "answer": "THAMES",
+        "clue": "London's river, on flood alert from Putney Bridge to Teddington Weir",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Cold end to 2026 expected in UK with snow possible in some areas",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "DHAKA",
+        "clue": "Bangladesh's capital, where Sheikh Hasina would be sent if arrested at the border",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "3D",
+            "guess": "KHAWAJA"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "3D",
+            "guess": "KHAWAJA"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "KHAWAJA"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "3D",
+            "guess": "KHAWAJA"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "7A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "5A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "PALACE"
+          },
+          {
+            "word": "3A",
+            "guess": "KHAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 8.0,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 7.0
+    },
+    "official_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 4.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 0.5
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "RASHFORD",
+        "clue": "Wythenshawe-born forward whose dipping finish off the post sealed Manchester United's win over Forest",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PALACE",
+        "clue": "Crystal ___, London club whose late Disasi header denied Arsenal; or a royal residence",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KHAN",
+        "clue": "Bollywood idol Shah Rukh, whose film \"King\" lost a fight scene after protests",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KHAWAJA",
+        "clue": "Usman, the cricketer whose book reignited the sandpapergate inferno",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ROOT",
+        "clue": "England's Joe, whose 46 was the top order's best; or a plant's underground part",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "OBAMA",
+        "clue": "Former US president Barack, whose cameo couldn't save Larry David's historical sketch show",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "THAMES",
+        "clue": "London's river, on flood alert from Putney Bridge to Teddington Weir",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DHAKA",
+        "clue": "Bangladesh's capital, where Sheikh Hasina would be sent if arrested at the border",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}
