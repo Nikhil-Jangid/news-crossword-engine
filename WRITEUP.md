@@ -1,36 +1,38 @@
 # A crossword engine that learns
 
-**Result.** On six days the creator had not trained on, its learned strategy put 43 of 54 plays on target (5 or 6 words solved). Its starting strategy managed 11 of 54. Average distance from the target fell from 3.28 to 0.61.
+**Goal:** each of three simulated readers should solve 5 or 6 of the 8 words. I call a play that does this "on target". Each puzzle is played 9 times (3 readers, 3 plays each).
 
-| | Starting strategy | Learned strategy |
+**Result:** I compared the creator's starting strategy with the one it learned, on the same news. It never trained on any of these days.
+
+| Plays on target | Starting strategy | Learned strategy |
 |---|---|---|
-| 3 final days (28, 29, 31 Dec) | 9/27 on target | 17/27 |
-| 3 extra days (26, 27, 30 Dec) | 2/27 | 26/27 |
+| The 3 final puzzles (28, 29, 31 Dec) | 9 of 27 | **17 of 27** |
+| 3 extra test days (26, 27, 30 Dec) | 2 of 27 | **26 of 27** |
 
-It was better on four days, tied on one (31 Dec) and worse on one (29 Dec). In the official plays of the three final puzzles, 5 of 9 scores were on target; the other four were 7, so the puzzles still lean slightly easy.
+The learned strategy was better on four days, about the same on 31 Dec and worse on 29 Dec. The plays saved in the three puzzle files (one per reader) have 5 of 9 scores on target. The other four are 7, so the puzzles are still slightly easy.
 
 ## Key choices
-- **Claude proposes, Python decides.** Opus picks answers and writes clues, and Sonnet fact-checks each clue against its article. Python confirms the source of every word, builds the grid, counts misses and measures results.
-- **A small, cheap player (Haiku).** Every call is a new process with no memory, tools or answers.
-- **Limited learning.** The creator can change the word mix, clue difficulty and up to 8 written lessons, in small steps, so each round's effect can be read.
-- **The Guardian** for news, because it gives full articles for an exact date.
+- **Claude proposes, Python decides.** Opus picks answers and writes clues, and Sonnet fact-checks each clue. Python confirms every word is in the news, builds the grid, counts misses and measures results.
+- **A small, cheap model (Haiku) as the player.** Each call starts fresh, with no memory, tools or answers.
+- **Small learning steps.** Each round, the creator can adjust the word mix, clue difficulty and its written lessons.
+- **The Guardian for news,** because it gives full articles for an exact date.
 
 ## What I rejected
-- **Letting a model build the grid:** a search is reliable and can be tested.
-- **Fine-tuning:** five rounds is far too little data, and written lessons can be read and checked.
-- **My first full run.** The player had to estimate how many people in 100 would know an answer, and ordinary words like DONKEY were rejected. The improvement was not convincing. I fixed the rule on separate trial days, froze it and reran all five rounds from the start. The first run is in `runs/first-run`.
+- **Letting a model build the grid:** a Python search is reliable and can be tested.
+- **Fine-tuning:** five rounds is too little data, and written lessons can be read and checked.
+- **My first full run:** the player's "would an ordinary person know this?" rule was too strict and rejected words like DONKEY. That run showed no convincing improvement. I fixed the rule using separate days, then reran all five rounds from the start.
 
 ## What the creator learned
-Distance from target by round: 2.0, 4.3, 3.0, 0.7, 0.7.
+Average words solved by the three readers in each round: 6.4, 7.4, 4.0, 5.7, 5.1.
 1. Harder clues alone swung the puzzles from too easy (round 2) to too hard (round 3).
-2. The mix of words mattered more. Everyone sees the headlines, so they are common ground. It moved from 2 headline words to 5, plus one word for each fan.
-3. Each clue should say what form of answer it wants, after readers gave a person's name where a title was needed.
+2. The word mix mattered more. Every reader sees the headlines, so it moved from 2 headline words to 5, plus one word for each reader's own topic.
+3. A clue should say what kind of answer it wants, such as a surname or a job title.
 
 ## Is the improvement real?
-I think so, since it held on unseen days against the starting strategy on the same news. But six days is a small sample, and everything was measured with simulated players, not people. I added the three extra days after seeing the first three, to test the result further. I had also seen those extra days in the first run, though this creator had not.
+I think so, because it held up on news the creator had not seen. But six days is a small sample and the readers are simulated. I added the extra days after seeing the first three results, as a further test. I had seen those days in my first run, but this creator had not.
 
 ## Where the player is unlike a real person
-- It remembers every headline perfectly. The learned recipe relies on this, so real people would probably score lower.
-- It always solves words from its own topic, and never gets bored or distracted.
-- A model judges what is "general knowledge". In testing, that rule let through more fan-only names than I had aimed for (`runs/rule-check`).
-- Hitting 5 or 6 does not prove a puzzle is fun. I tried the final puzzles without having read that day's news, and many clues confused me because I had not heard of the people or events. The player always knows the headlines, so it could not show this. Next I would use fewer surnames, add a fair general hint to every clue, and test with real readers.
+- It has every headline in front of it while playing, and the learned mix relies on that. Real people would probably score lower.
+- It always solved its own topic's words on the test days, and it never gets bored.
+- A model decides what counts as general knowledge, and it lets some fan-only names through.
+- It can't say if a puzzle is fun. I tried the final puzzles without reading that day's news, and many clues confused me because I didn't know the people or events. Next I would use fewer surnames, add a fair general hint to every clue and test with real readers.

@@ -15,10 +15,11 @@ PER_TOPIC = {"sports": 12, "entertainment": 12, "current_affairs": 14}
 def _key():
     if os.environ.get("GUARDIAN_API_KEY"):
         return os.environ["GUARDIAN_API_KEY"]
-    for line in (ROOT / ".env").read_text().splitlines():
+    env = ROOT / ".env"
+    for line in env.read_text().splitlines() if env.exists() else []:
         if line.startswith("GUARDIAN_API_KEY="):
             return line.split("=", 1)[1].strip()
-    raise SystemExit("Set GUARDIAN_API_KEY in .env")
+    raise SystemExit("No Guardian key found. Put GUARDIAN_API_KEY=your-key in a file named .env (see README).")
 
 
 def _pick(rows, n, rng):
