@@ -20,7 +20,7 @@ class Engine(unittest.TestCase):
     def test_grids_pass_official_checker(self):
         for seed in range(24):
             rows, words = self.built(seed)
-            fake = lambda m, s, u, sch, e: {"word": u.split("\n")[1].split(":")[0], "guess": "", "people_in_100": 0}
+            fake = lambda m, s, u, sch, e: {"word": u.split("\n")[1].split(":")[0], "guess": "", "known_by": "obscure"}
             plays = [player.play(p, words, NEWS, fake) for p in player.PERSONAS]
             p = {"puzzle_id": "t", "news_date": "2026-12-30", "grid": rows, "plays": plays, "words": [
                 {**w, "source": {"title": "t", "url": "http://x", "published_date": "2026-12-30"}} for w in words]}
@@ -35,7 +35,7 @@ class Engine(unittest.TestCase):
 
         def fake(m, system, user, sch, e):
             prompts.append(system + user)
-            return {"word": words[0]["id"], "guess": "ZZZ", "people_in_100": 0}
+            return {"word": words[0]["id"], "guess": "ZZZ", "known_by": "obscure"}
         player.play("current_affairs_fan", words, NEWS, fake)
         for w in words:
             self.assertFalse(any(w["answer"] in p for p in prompts))
@@ -48,16 +48,16 @@ class Engine(unittest.TestCase):
 
     def test_unread_obscure_answers_do_not_count(self):
         _, words = self.built(2)
-        def fake(share):
+        def fake(group):
             def f(m, system, user, sch, e):
                 wid = user.split("\n")[1].split(":")[0]
-                return {"word": wid, "guess": next(w["answer"] for w in words if w["id"] == wid), "people_in_100": share}
+                return {"word": wid, "guess": next(w["answer"] for w in words if w["id"] == wid), "known_by": group}
             return f
-        self.assertEqual(player.play("sports_fan", words, NEWS, fake(20))["words_solved"], 0)
-        self.assertEqual(player.play("sports_fan", words, NEWS, fake(90))["words_solved"], 8)
+        self.assertEqual(player.play("sports_fan", words, NEWS, fake("followers"))["words_solved"], 0)
+        self.assertEqual(player.play("sports_fan", words, NEWS, fake("everyday"))["words_solved"], 8)
         read = [{**NEWS[0], "body": " ".join(w["answer"] for w in words)}, NEWS[1]]
-        self.assertEqual(player.play("sports_fan", words, read, fake(20))["words_solved"], 8)
-        self.assertEqual(player.play("entertainment_fan", words, read, fake(20))["words_solved"], 0)
+        self.assertEqual(player.play("sports_fan", words, read, fake("followers"))["words_solved"], 8)
+        self.assertEqual(player.play("entertainment_fan", words, read, fake("followers"))["words_solved"], 0)
 
     def test_short_word_cannot_hide_inside_longer_one(self):
         cells = {(r, 3): ch for r, ch in enumerate("ALDI", 3)}

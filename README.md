@@ -42,11 +42,15 @@ topic only. Each model call is a new isolated process with no tools, memory or a
 misses and ends the game. Guesses are marked right or wrong at once, and each word gets one attempt.
 
 **Keeping the player human:** a model knows far more than a person. A guess counts only if the word was
-in something that persona read, or the player estimates that at least 60 in 100 ordinary adults would get it.
+in something that persona read, or the player classes it as everyday or a household name, not fan knowledge.
+`runs/rule-check` shows how this rule was tested.
 
 ## Output
 
 `runs/main/improvement_log.md` is the log written by the code. `comparison.md` compares the starting and
 trained strategies. `puzzles/` holds the three puzzles. The other files keep every play and strategy version.
+
+`runs/first-run` is an earlier complete run, kept for honesty. Its player used a stricter knowledge rule that rejected
+ordinary words such as DONKEY, so the rule was fixed on trial days and all 5 rounds were run again from the start.
 
 Article text is not in this repo: it belongs to the Guardian and is downloaded again when needed.

@@ -1,0 +1,2462 @@
+[
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "BRADMAN",
+  "clue": "Australian batting great who made tons in his first four Melbourne Tests",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 40
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 4
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "WIMBLEDON",
+  "clue": "Tennis tournament imagined handing trophies to all four semi-finalists, in a jab at boxing",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 5
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 4
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": false,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "obscure"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "obscure"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "RABADA",
+  "clue": "South African paceman Kagiso, whose unpredictable bounce troubled England's Jordan Cox",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "BARNES",
+  "clue": "Harvey who struck twice and set up another in Newcastle's rout of Brentford",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 6
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "TEA",
+  "clue": "Hot drink, in ginger and lemon form, that fuels Arteta's early-morning writing",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "FOREST",
+  "clue": "Nottingham club whose midfielder Schlager cycles to training; also a large wood",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 75
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "BICYCLE",
+  "clue": "Pedal-powered transport that sometimes gets Forest's Xaver Schlager to training faster than driving",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "UMBRELLA",
+  "clue": "Rainy-day accessory worth grabbing in drizzly Vancouver during MLS Cup week",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 95
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "SCROOGE",
+  "clue": "Dickens's humbug-hating miser, played by Jeremy Peaker for Opera North",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "PIANO",
+  "clue": "Keyboard instrument joining accordion, double bass and bells in Opera North's Scrooge show",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 40
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "BLACKFISH",
+  "clue": "Documentary about captive orcas that hit Sea World's bottom line",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "CASTLE",
+  "clue": "Fortified setting where Miranda Hart's celebrities play Victorian parlour games",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 65
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "LORDE",
+  "clue": "Singer sharing the Strictly final's music bill with Imagine Dragons and Moulin Rouge",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 0
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 3
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": false,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": false,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "REINDEER",
+  "clue": "Antlered animals needing herding as Lapland's Santaland prepares for guests",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 80
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "ERIVO",
+  "clue": "Cynthia who guest-hosted SNL UK and starred in its Nigerian Wicked sketch",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 5
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "GLINDA",
+  "clue": "Good witch of Oz, sent to LagOz with Elphaba in an SNL UK spoof",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 75
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 88
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 60
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "PUTIN",
+  "clue": "Kremlin leader who addressed the G20 by video while Lavrov mingled in person",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "PALACE",
+  "clue": "Royal residence, like the Buckingham one that questioned Burnham's Lords plans",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 75
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 95
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-19",
+  "answer": "ROBOT",
+  "clue": "Mechanical courier a retired Philadelphia professor was ticketed for obstructing",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 30
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": false,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "BAVUMA",
+  "clue": "South Africa captain whose patient 81 ended with the faintest of edges before tea",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 1
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 1
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "YORKER",
+  "clue": "Full-length delivery, speared towards middle stump, with which Robinson ended Ackerman's scoop-happy stay",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 6
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "MOYES",
+  "clue": "Everton manager whose 500th Premier League match in charge ended in exasperation",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "LAZIO",
+  "clue": "Roman club sitting top of Serie A, with double Napoli's points tally",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "DETTORI",
+  "clue": "Champion jockey Frankie, who joined Luca Cumani's stable as a teenage apprentice",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "EMERY",
+  "clue": "Unai, the Villa boss who has left Garnacho out in the cold",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "CHALAMET",
+  "clue": "French-speaking Hollywood star Timothée, suggested as a future host for SNL France",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "ELVIS",
+  "clue": "Heartbreak Hotel singer who was a favourite in Shakin' Stevens' crowded childhood home",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 88
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 88
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "BEATLES",
+  "clue": "Band who once played a famous club near Liverpool's Cavern Walks shopping centre",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 80
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 75
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "BURKE",
+  "clue": "Tony, the Australian minister who likened the summer's cyber-attacks to bushfires",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "SYDNEY",
+  "clue": "Australian city offering free swims and cooling hubs, with Clover Moore as lord mayor",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "CANADA",
+  "clue": "Carney's country, Trump's trade war foe, which still says \"Lake Ontario\"",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "tuning",
+  "day": "2026-12-20",
+  "answer": "CARNEY",
+  "clue": "Canadian prime minister who insisted Lake Ontario's name is \"then, now and always\"",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "HART",
+  "clue": "Miranda, the comedian hosting celebrities in a castle for silly Victorian parlour games",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 15
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "MOSS",
+  "clue": "Supermodel Kate, scouted by the agency whose owner now frets about AI rivals",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 20
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "MICROSOFT",
+  "clue": "Tech giant that revealed the NemesIIS flaw; within a day, 26 Sophos customers were affected",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 15
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 5
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "CENTURION",
+  "clue": "Roman officer whose name marks the venue for South Africa's second Test against England",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "PARIS",
+  "clue": "European capital where Gloucester lost to Racing 92 before Saracens beat them too",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "GINGER",
+  "clue": "Spicy root that joined lemon in Arteta's early-morning tea",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 50
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "HALLOWEEN",
+  "clue": "Spooky occasion when plenty of people surely dressed up as Elizabeth Holmes",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 80
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 80
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "CRAB",
+  "clue": "Sideways-scuttling creature Katherine Ryan mimics by tucking her bustle into her pants",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 60
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "WINE",
+  "clue": "Cellar stock: Joe and Lauren's delayed Tasmanian jobs are in this industry",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 20
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-19",
+  "answer": "AMAZON",
+  "clue": "Online retail giant that, despite its robots, planned extra seasonal hiring this year",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 60
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "BEARS",
+  "clue": "Bristol's rugby side, or grizzly types, who finally shook off Harlequins",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 40
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 15
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "CHELSEA",
+  "clue": "London club with no January plans to rescue Garnacho from his Villa loan misery",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "FULHAM",
+  "clue": "London club that was Ipswich's last victim before O'Neil's winless slide",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "ZENDAYA",
+  "clue": "Single-named star who plays Chani, Paul Atreides's estranged partner, in the third \"Dune\"",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 60
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "OSCAR",
+  "clue": "Golden statuette that eluded Geneviève Bujold, despite a nomination for playing Anne Boleyn",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 80
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 75
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "WEAVER",
+  "clue": "Sigourney, the \"Alien\" star who was Lauren Laverne's last Desert Island castaway",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 10
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "NETFLIX",
+  "clue": "Streaming giant whose new take on Lizzy and Darcy has split viewers",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "REEVES",
+  "clue": "Rachel whose \"formidably tight spending plans\" are debated alongside Burnham's 10-year vision",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "TESCO",
+  "clue": "Supermarket that keeps shoppers' purchase records for up to seven years",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "GREALISH",
+  "clue": "Jack sent on at half-time in Everton's triple change at Nottingham Forest",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 3
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 2
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 1
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "obscure"
+   },
+   {
+    "model_right": false,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "SHERROCK",
+  "clue": "Fallon, the darts trailblazer whose 2019 feat Beau Greaves has now matched",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 1
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 1
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": 2
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "MOSCOW",
+  "clue": "Russian capital, accused of stoking tensions to erode Europe's support for Kyiv",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 92
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 90
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "MOURINHO",
+  "clue": "José, whose Real Madrid side go into the winter break chasing Barcelona",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 12
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 3
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "BARCELONA",
+  "clue": "Catalan side enjoying La Liga's winter break eight points above Real Madrid",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 50
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 45
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "famous"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "EPSOM",
+  "clue": "Derby venue where Luca Cumani triumphed with Kahyasi and High-Rise",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 40
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "WOLVES",
+  "clue": "Molineux pack that Gary O'Neil managed before his spells at Strasbourg and Ipswich",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 35
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 25
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "HAWAII",
+  "clue": "Pacific US state that's home to Carissa Moore, runner-up to Picklum at Pipeline",
+  "my_label": "known",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 70
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": 85
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 55
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   },
+   {
+    "model_right": true,
+    "rule_allows": true,
+    "said": "everyday"
+   }
+  ]
+ },
+ {
+  "set": "validation",
+  "day": "2026-12-20",
+  "answer": "GILMOUR",
+  "clue": "Pink Floyd's David, looking back in the BBC Four documentary \"Whatever It Takes\"",
+  "my_label": "fans",
+  "old_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 8
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 4
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": 20
+   }
+  ],
+  "new_rule": [
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   },
+   {
+    "model_right": false,
+    "rule_allows": false,
+    "said": "obscure"
+   },
+   {
+    "model_right": true,
+    "rule_allows": false,
+    "said": "followers"
+   }
+  ]
+ }
+]

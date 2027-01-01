@@ -1,7 +1,7 @@
 """The player: three fixed personas. Python enforces what they read, misses and giving up."""
 from concurrent.futures import ThreadPoolExecutor
 import re
-from .llm import INT, PLAYER, STR, ask, obj
+from .llm import PLAYER, STR, ask, obj
 
 PERSONAS = {
     "sports_fan": ("sports", "cricket, football and other sports", 3),
@@ -9,9 +9,10 @@ PERSONAS = {
     "current_affairs_fan": ("current_affairs", "politics, business and technology", 6),
 }
 # A model remembers far more than a person. An answer the persona did not read today only counts
-# if at least this many of 100 ordinary adults would get it from the clue and letters.
-COMMON_KNOWLEDGE = 60
-SCHEMA = obj(word=STR, guess=STR, people_in_100=INT)
+# if it is general knowledge. Named groups are steadier than asking the model for a percentage.
+KNOWN_BY = ("everyday", "famous", "followers", "obscure")
+GENERAL_KNOWLEDGE = ("everyday", "famous")
+SCHEMA = obj(word=STR, guess=STR, known_by={"type": "string", "enum": list(KNOWN_BY)})
 
 SYSTEM = """You are an ordinary newspaper reader solving a small news crossword. You follow {likes}.
 This morning you read the full articles below, and only glanced at the headlines of everything else.
@@ -21,8 +22,12 @@ Pick ONE unsolved clue, the one you feel surest about, and answer it.
 - You are not an expert outside your interests. If nothing comes to mind, return an empty guess.
 - The guess must be one word in capital letters A-Z that fits the pattern.
 Return the clue id in "word" and your answer in "guess".
-In "people_in_100", estimate honestly: of 100 ordinary adults who do not follow this subject and saw no news today,
-how many would get this answer from the clue and pattern alone? Surnames of athletes, actors and officials are usually low.
+In "known_by", say who would know this answer without having read today's news:
+- everyday: an ordinary word, animal, object, or well-known country or city
+- famous: a true household name. A teenager and a grandparent who both ignore this subject would know it (Shakespeare, Coca-Cola, the Olympics)
+- followers: known mainly to people who follow the subject. This covers most athletes, managers, politicians, actors, singers, characters, documentaries and specialist terms, even award winners. If torn between famous and followers, choose followers
+- obscure: known to few people, or the clue only makes sense to someone who read the story
+Judge the public, not yourself: you recognise far more names than most people do.
 
 ALL OF TODAY'S HEADLINES
 {headlines}
@@ -65,7 +70,7 @@ def play(persona, words, articles, ask=ask):
         got = ask(PLAYER, system, "Unsolved clues:\n" + clues, SCHEMA, "low")
         wid = got["word"].strip().upper()
         guess = "".join(ch for ch in got["guess"].upper() if "A" <= ch <= "Z")
-        if guess not in read and got["people_in_100"] < COMMON_KNOWLEDGE:
+        if guess not in read and got["known_by"] not in GENERAL_KNOWLEDGE:
             guess = ""  # the model knows it, but this reader would not
         if wid not in left:  # named a clue that isn't open: counts as a blank on the first open one
             wid, guess = next(iter(left)), ""
