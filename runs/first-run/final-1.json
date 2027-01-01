@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-26",
+    "grid": [
+      "CUBA##H##",
+      "##E###O##",
+      "#HACKERS#",
+      "##C#E#S##",
+      "#CHIMNEY#",
+      "####P#S##",
+      "#ROOT####",
+      "####O####",
+      "##DONKEY#"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "CUBA",
+        "clue": "Island whose president promised \"no surrender and no surprises\" amid talk of US attack",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "BEACH",
+        "clue": "Sandy seaside spot where gorgeous eyes inspired Electric Blue, by its co-writer's account",
+        "topic": "entertainment",
+        "source": {
+          "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+          "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "HORSES",
+        "clue": "Animals ridden with saddles that join dogs in following trail hunting's laid scent",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "HACKERS",
+        "clue": "Computer intruders who stole card details from over 30,000 online fashion shoppers",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "KEMPTON",
+        "clue": "Racecourse where five-year-old Lulamba romped home by 13 lengths on Saturday",
+        "topic": "sports",
+        "source": {
+          "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "answer": "CHIMNEY",
+        "clue": "Rooftop smoke outlet; a burger restaurant's sent meaty fog drifting over England's Test",
+        "topic": "sports",
+        "source": {
+          "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "ROOT",
+        "clue": "Cricket captain back within the hour after landing on a metal boundary stake",
+        "topic": "sports",
+        "source": {
+          "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "DONKEY",
+        "clue": "Long-eared animal; a 'Little' one is a disguise on The Masked Singer's Christmas special",
+        "topic": "entertainment",
+        "source": {
+          "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "8A",
+            "guess": "DONKEY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "HORSES"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "Start an open word's clue with a plain general description that works without the story, then add the story detail. It may briefly suggest two or three words, but should not be a full textbook definition.",
+      "In an open word's clue, avoid puns, obscure phrases and specialist or slang uses of the word. If the story part could confuse an outsider, use a simpler detail.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym, wordplay or full definition that lets outsiders solve it.",
+      "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "Test each topic clue by covering the story part. For an open word, the rest should lead about two in three outsiders to the one right answer. For a fan word, the rest should leave many possible answers.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "8A",
+            "guess": "DONKEY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "HORSES"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "DONKEY"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "2D",
+            "guess": "BEACH"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "HORSES"
+          },
+          {
+            "word": "2D",
+            "guess": "BEACH"
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "5D",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          },
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "8A",
+            "guess": "DONKEY"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "HORSES"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4A",
+            "guess": "HACKERS"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "HORSES"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "CHIMNEY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 5.0,
+      "entertainment_fan": 4.67,
+      "current_affairs_fan": 5.0
+    },
+    "official_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": 2,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.17,
+        "current_affairs_fan": 0.33
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 0.17
+      },
+      "current_affairs": {
+        "sports_fan": 0.5,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "CUBA",
+        "clue": "Island whose president promised \"no surrender and no surprises\" amid talk of US attack",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BEACH",
+        "clue": "Sandy seaside spot where gorgeous eyes inspired Electric Blue, by its co-writer's account",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HORSES",
+        "clue": "Animals ridden with saddles that join dogs in following trail hunting's laid scent",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HACKERS",
+        "clue": "Computer intruders who stole card details from over 30,000 online fashion shoppers",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KEMPTON",
+        "clue": "Racecourse where five-year-old Lulamba romped home by 13 lengths on Saturday",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CHIMNEY",
+        "clue": "Rooftop smoke outlet; a burger restaurant's sent meaty fog drifting over England's Test",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ROOT",
+        "clue": "Cricket captain back within the hour after landing on a metal boundary stake",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DONKEY",
+        "clue": "Long-eared animal; a 'Little' one is a disguise on The Masked Singer's Christmas special",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

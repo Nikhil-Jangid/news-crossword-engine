@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-1",
+    "news_date": "2026-12-26",
+    "grid": [
+      "######B##",
+      "B###M#A##",
+      "R#K#IDRIS",
+      "I#U#T#R#A",
+      "G#DUCKETT",
+      "H#U#H#L#U",
+      "T#S#E###R",
+      "O###L###N",
+      "NETFLIX##"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "BARREL",
+        "clue": "Oak vessel where a chianti classico slowly matures in Antinori's Tuscan cellar",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+          "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "BRIGHTON",
+        "clue": "Seaside city whose team sank Fulham 4-0 on Boxing Day",
+        "topic": "sports",
+        "source": {
+          "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+          "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "MITCHELL",
+        "clue": "David who plays puzzle-setting sleuth Ludwig, snowed in at a Yorkshire hotel",
+        "topic": "entertainment",
+        "source": {
+          "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "KUDUS",
+        "clue": "Spurs winger Mohammed, whose deflected shot led to Maddison's scrappy winner against Bournemouth",
+        "topic": "sports",
+        "source": {
+          "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "answer": "IDRIS",
+        "clue": "Actor Elba, once helped by a grant, who presents a royal charity documentary",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "SATURN",
+        "clue": "Ringed planet that stargazers admired by telescope at a dark Scottish reservoir",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 3,
+        "answer": "DUCKETT",
+        "clue": "England batter Ben, six not out overnight in Centurion after Root's injury scare",
+        "topic": "sports",
+        "source": {
+          "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "NETFLIX",
+        "clue": "Streaming giant whose \"Heartstopper Forever\" moved a Guide reader to tears",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
+          "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "KUDUS"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "3D",
+            "guess": "MITCHELL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "KUDUS"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "3D",
+            "guess": "MITCHELL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "KUDUS"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "3D",
+            "guess": "MITCHELL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "KUDUS"
+          },
+          {
+            "word": "7A",
+            "guess": "DUCKETT"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "MITCHELL"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "5A",
+            "guess": "IDRIS"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BARREL"
+          },
+          {
+            "word": "6D",
+            "guess": "SATURN"
+          },
+          {
+            "word": "2D",
+            "guess": "BRIGHTON"
+          },
+          {
+            "word": "8A",
+            "guess": "NETFLIX"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 5.33,
+      "current_affairs_fan": 4.33
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.67,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.67
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.33,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.5
+      },
+      "current_affairs": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "BARREL",
+        "clue": "Oak vessel where a chianti classico slowly matures in Antinori's Tuscan cellar",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BRIGHTON",
+        "clue": "Seaside city whose team sank Fulham 4-0 on Boxing Day",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MITCHELL",
+        "clue": "David who plays puzzle-setting sleuth Ludwig, snowed in at a Yorkshire hotel",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KUDUS",
+        "clue": "Spurs winger Mohammed, whose deflected shot led to Maddison's scrappy winner against Bournemouth",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "IDRIS",
+        "clue": "Actor Elba, once helped by a grant, who presents a royal charity documentary",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SATURN",
+        "clue": "Ringed planet that stargazers admired by telescope at a dark Scottish reservoir",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DUCKETT",
+        "clue": "England batter Ben, six not out overnight in Centurion after Root's injury scare",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "NETFLIX",
+        "clue": "Streaming giant whose \"Heartstopper Forever\" moved a Guide reader to tears",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

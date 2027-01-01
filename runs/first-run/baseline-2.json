@@ -1,0 +1,843 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-2",
+    "news_date": "2026-12-27",
+    "grid": [
+      "#########",
+      "#######B#",
+      "R######U#",
+      "A#S#R##N#",
+      "DHAKA##N#",
+      "I#K#BOWIE",
+      "OBAMA##N#",
+      "####D##G#",
+      "##THAMES#"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "BUNNINGS",
+        "clue": "Australian hardware retailer that emailed all its online shoppers about a December hack",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "RADIO",
+        "clue": "Broadcasting medium whose pirates hid transmitters in London's chimneys and trees",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "answer": "SAKA",
+        "clue": "Bukayo, the sidelined Arsenal star missed as his side lacked spark at Palace",
+        "topic": "sports",
+        "source": {
+          "title": "Dowman may solve Arteta’s problems but Carragher’s canteen warning rings true",
+          "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 5,
+        "answer": "RABADA",
+        "clue": "Kagiso, the South African bowler who called Markram's bat mishap a \"freakish\" accident",
+        "topic": "sports",
+        "source": {
+          "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "DHAKA",
+        "clue": "Bangladesh's capital, where Sheikh Hasina would be sent if arrested at the border",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 5,
+        "answer": "BOWIE",
+        "clue": "David whose treasured albums, like those of Pink Floyd, helped spark vinyl's comeback",
+        "topic": "entertainment",
+        "source": {
+          "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+          "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "OBAMA",
+        "clue": "Barack who made a cameo in Larry David's disappointing historical sketch show",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "THAMES",
+        "clue": "London's river, into which Hismet Smakaj jumped to save a seven-year-old girl",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Citing migrant crime is no way to justify banning Albanians from UK visas",
+          "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "3D",
+            "guess": "SAKA"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "RABADA"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "6A",
+            "guess": "BOWIE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "3D",
+            "guess": "SAKA"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "4D",
+            "guess": "RABADA"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "6A",
+            "guess": "BOWIE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "3D",
+            "guess": "SAKA"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "4D",
+            "guess": "RABADA"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "6A",
+            "guess": "BOWIE"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "SAKA"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "4D",
+            "guess": "RABADA"
+          },
+          {
+            "word": "6A",
+            "guess": "BOWIE"
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "6A",
+            "guess": "BOWIE"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BUNNINGS"
+          },
+          {
+            "word": "2D",
+            "guess": "RADIO"
+          },
+          {
+            "word": "5A",
+            "guess": "DHAKA"
+          },
+          {
+            "word": "8A",
+            "guess": "THAMES"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "OBAMA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.0,
+      "entertainment_fan": 5.0,
+      "current_affairs_fan": 5.0
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 1.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.0
+      },
+      "entertainment": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.5
+      },
+      "current_affairs": {
+        "sports_fan": 0.83,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "BUNNINGS",
+        "clue": "Australian hardware retailer that emailed all its online shoppers about a December hack",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RADIO",
+        "clue": "Broadcasting medium whose pirates hid transmitters in London's chimneys and trees",
+        "bucket": "headline",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SAKA",
+        "clue": "Bukayo, the sidelined Arsenal star missed as his side lacked spark at Palace",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RABADA",
+        "clue": "Kagiso, the South African bowler who called Markram's bat mishap a \"freakish\" accident",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DHAKA",
+        "clue": "Bangladesh's capital, where Sheikh Hasina would be sent if arrested at the border",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BOWIE",
+        "clue": "David whose treasured albums, like those of Pink Floyd, helped spark vinyl's comeback",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "OBAMA",
+        "clue": "Barack who made a cameo in Larry David's disappointing historical sketch show",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "THAMES",
+        "clue": "London's river, into which Hismet Smakaj jumped to save a seven-year-old girl",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

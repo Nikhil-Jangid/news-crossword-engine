@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "CUBA##H##",
+    "##E###O##",
+    "#HACKERS#",
+    "##C#E#S##",
+    "#CHIMNEY#",
+    "####P#S##",
+    "#ROOT####",
+    "####O####",
+    "##DONKEY#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CUBA",
+      "clue": "Island whose president promised \"no surrender and no surprises\" amid talk of US attack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BEACH",
+      "clue": "Sandy seaside spot where gorgeous eyes inspired Electric Blue, by its co-writer's account",
+      "topic": "entertainment",
+      "source": {
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "HORSES",
+      "clue": "Animals ridden with saddles that join dogs in following trail hunting's laid scent",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "HACKERS",
+      "clue": "Computer intruders who stole card details from over 30,000 online fashion shoppers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "KEMPTON",
+      "clue": "Racecourse where five-year-old Lulamba romped home by 13 lengths on Saturday",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CHIMNEY",
+      "clue": "Rooftop smoke outlet; a burger restaurant's sent meaty fog drifting over England's Test",
+      "topic": "sports",
+      "source": {
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ROOT",
+      "clue": "Cricket captain back within the hour after landing on a metal boundary stake",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "DONKEY",
+      "clue": "Long-eared animal; a 'Little' one is a disguise on The Masked Singer's Christmas special",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "5D",
+          "guess": "KEMPTON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "CHIMNEY"
+        },
+        {
+          "word": "4A",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "DONKEY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3D",
+          "guess": "HORSES"
+        },
+        {
+          "word": "4A",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

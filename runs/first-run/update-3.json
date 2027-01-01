@@ -1,0 +1,51 @@
+{
+  "strategy": {
+    "version": 3,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "In sports and entertainment, pair one open word that outsiders can work out with one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "In current affairs, make both answers middling: a recognisable place, object or term that an outsider would get less than half the time. Avoid school-level general knowledge and words the definition gives away.",
+      "For an open word, use an everyday noun with a fair general hint. In sports give a clear definition; in entertainment keep the hint partial, so outsiders have to think.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "For sports, never use two names of people, clubs, venues or club cities. One answer must be an ordinary word that someone who ignores sport would know.",
+      "Before accepting a topic clue, cover the story part. If the remaining definition alone gives the answer, use it only as an open word; otherwise loosen the definition.",
+      "Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word.",
+      "Never place two fan or middling words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "Across all three rounds, every reader solved every headline word and every word from their own topic. That gives each reader a fixed 4 solves under a 2/2/2/2 mix, so the score depends on the 4 words from the other two topics. To land on 5 or 6, a reader should solve 1 to 2 of those 4.\n\nIn round 3 they solved too many: sports_fan 3.33, entertainment_fan 2.67 and current_affairs_fan 2.33.\n\n- Current affairs was the main cause. Both answers were common knowledge with a full definition in the clue (LATIN, OMEGA), so sports_fan solved 100% and entertainment_fan 83%. The rule of one open word and one fan word was not followed. In rounds 1 and 2, less obvious words such as PALERMO, BALACLAVA and SHANGHAI were solved by outsiders between 0/3 and 2/3 of the time, which is the useful range.\n- Sports worked as intended: one everyday word solved by all (SANDPAPER) and one specialist name solved only by the fan (KEMPTON). Round 1 showed that two names shut outsiders out completely.\n- Entertainment was slightly generous. MAYOR was given away by its definition, and POTPOURRI was solved by 1/3 of outsiders. In round 2, the clues that relied on a story detail (NETBALL, CELLIST) shut outsiders out.\n\nOne fully open word plus one leaky fan word per topic puts outsiders just above 6, so at least one topic needs to give away less. There were no wrong guesses in any round, so misses came from not knowing the answer rather than from ambiguous clues. The only give-up was sports_fan in round 2, when three entertainment words were used.",
+    "changes": [
+      "difficulty headline: 3 -> 4",
+      "difficulty current_affairs: 3 -> 4",
+      "lesson added: In sports and entertainment, pair one open word that outsiders can work out with one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "lesson added: In current affairs, make both answers middling: a recognisable place, object or term that an outsider would get less than half the time. Avoid school-level general knowledge and words the definition gives away.",
+      "lesson added: For an open word, use an everyday noun with a fair general hint. In sports give a clear definition; in entertainment keep the hint partial, so outsiders have to think.",
+      "lesson added: For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "lesson added: For sports, never use two names of people, clubs, venues or club cities. One answer must be an ordinary word that someone who ignores sport would know.",
+      "lesson added: Before accepting a topic clue, cover the story part. If the remaining definition alone gives the answer, use it only as an open word; otherwise loosen the definition.",
+      "lesson added: Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word.",
+      "lesson added: Never place two fan or middling words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row.",
+      "lesson dropped: In each topic bucket, pair one open word that outsiders can work out with one fan word that mainly rewards readers of that article. Never make both open or both fan-only.",
+      "lesson dropped: For the open word, choose an everyday noun or widely known term and include a clear general definition alongside the story detail.",
+      "lesson dropped: For the fan word, rest the clue on a detail from the article and keep the general hint light, so outsiders solve it only occasionally.",
+      "lesson dropped: For sports, never use two names of people, clubs or club cities. At least one answer must be an ordinary word that someone who ignores sport would know.",
+      "lesson dropped: For current affairs fan words, well-known places or objects with a fair general hint work well, because outsiders solve them some of the time.",
+      "lesson dropped: Avoid world-famous entertainment answers that the definition alone gives away.",
+      "lesson dropped: Keep each clue to one unambiguous answer, with the story detail and the definition pointing to the same word.",
+      "lesson dropped: Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ],
+    "expected_effect": "All three readers should drop from round 3 into or close to the 5 to 6 range. Each keeps about 4 solves from headlines and their own topic.\n\n- sports_fan: about 5.8, down from 7.33. They should get about 1 entertainment word and 0.8 of the 2 current affairs words, instead of both.\n- entertainment_fan: about 5.7, down from 6.67. They should get the open sports word and about 0.7 current affairs words.\n- current_affairs_fan: about 5.9, down from 6.33. The current affairs change does not affect them, so their drop relies on entertainment clues leaking less. They are the most likely to finish slightly above 6.\n\nRaising headlines to level 4 should have little effect, because every headline word has been solved so far. It may cost a reader an occasional word. The main risk is current affairs becoming fully closed to outsiders, which would leave sports_fan and entertainment_fan near 5, still within target. Give-ups should stay rare because hard words are kept apart."
+  }
+}

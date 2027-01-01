@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-23",
+    "grid": [
+      "###S#C###",
+      "##MAYOR#L",
+      "###N#R##A",
+      "###D#D##T",
+      "POTPOURRI",
+      "#M#A#R##N",
+      "KEMPTON##",
+      "#G#E#Y###",
+      "#A#R#SPIN"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "SANDPAPER",
+        "clue": "Abrasive material for smoothing wood, back to haunt Australia's cricketers this year",
+        "topic": "sports",
+        "source": {
+          "title": "Penisgate, Clicky Ponting and Man City: the year cheating rows consumed sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/penisgate-clicky-ponting-and-man-city-the-year-cheating-rows-consumed-sport",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "CORDUROYS",
+        "clue": "Ridged trousers, worn in exuberant yellow by Nigel Farage in Reform's Christmas advert",
+        "topic": "current_affairs",
+        "source": {
+          "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 3,
+        "answer": "MAYOR",
+        "clue": "Town leader, like Eastwood when he eased Carmel's curbs on ice-cream cones",
+        "topic": "entertainment",
+        "source": {
+          "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated",
+          "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "LATIN",
+        "clue": "Ancient Roman language in which O Come, All Ye Faithful was first written",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The Christmas story is a rebuttal to the hard right",
+          "url": "https://www.theguardian.com/world/2026/dec/23/the-christmas-story-is-a-rebuttal-to-the-hard-right",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "POTPOURRI",
+        "clue": "Fragrant mixture that gave producer Debit the title for her explosive dancefloor album",
+        "topic": "entertainment",
+        "source": {
+          "title": "The 10 best global albums of 2026",
+          "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "answer": "OMEGA",
+        "clue": "Last Greek letter, and a watch brand on MP Al Carns's stolen list",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Labour MP Al Carns says thieves stole all his military medals in Dorset burglary",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "KEMPTON",
+        "clue": "Surrey racecourse, a frontrunner's track, that stages the King George VI Chase",
+        "topic": "sports",
+        "source": {
+          "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 6,
+        "answer": "SPIN",
+        "clue": "Whirling motion Todd Murphy puts on a cricket ball, hoping for Boxing Day selection",
+        "topic": "sports",
+        "source": {
+          "title": "Australia’s spin cycle puts Murphy in frame for home Test debut: ‘It has been set and forget’",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/australia-cricket-team-boxing-day-test-todd-murphy-spin-bowling",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "7A",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 2,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each topic bucket, pair one open word that outsiders can work out with one fan word that mainly rewards readers of that article. Never make both open or both fan-only.",
+      "For the open word, choose an everyday noun or widely known term and include a clear general definition alongside the story detail.",
+      "For the fan word, rest the clue on a detail from the article and keep the general hint light, so outsiders solve it only occasionally.",
+      "For sports, never use two names of people, clubs or club cities. At least one answer must be an ordinary word that someone who ignores sport would know.",
+      "For current affairs fan words, well-known places or objects with a fair general hint work well, because outsiders solve them some of the time.",
+      "Avoid world-famous entertainment answers that the definition alone gives away.",
+      "Keep each clue to one unambiguous answer, with the story detail and the definition pointing to the same word.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "7A",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "7A",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "7A",
+            "guess": "KEMPTON"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SPIN"
+          },
+          {
+            "word": "6D",
+            "guess": "OMEGA"
+          },
+          {
+            "word": "1D",
+            "guess": "SANDPAPER"
+          },
+          {
+            "word": "2D",
+            "guess": "CORDUROYS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "LATIN"
+          },
+          {
+            "word": "3A",
+            "guess": "MAYOR"
+          },
+          {
+            "word": "5A",
+            "guess": "POTPOURRI"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 7.33,
+      "entertainment_fan": 6.67,
+      "current_affairs_fan": 6.33
+    },
+    "official_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 2.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 0.5
+      },
+      "entertainment": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.67
+      },
+      "current_affairs": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "SANDPAPER",
+        "clue": "Abrasive material for smoothing wood, back to haunt Australia's cricketers this year",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CORDUROYS",
+        "clue": "Ridged trousers, worn in exuberant yellow by Nigel Farage in Reform's Christmas advert",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MAYOR",
+        "clue": "Town leader, like Eastwood when he eased Carmel's curbs on ice-cream cones",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "LATIN",
+        "clue": "Ancient Roman language in which O Come, All Ye Faithful was first written",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "POTPOURRI",
+        "clue": "Fragrant mixture that gave producer Debit the title for her explosive dancefloor album",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "OMEGA",
+        "clue": "Last Greek letter, and a watch brand on MP Al Carns's stolen list",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "KEMPTON",
+        "clue": "Surrey racecourse, a frontrunner's track, that stages the King George VI Chase",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SPIN",
+        "clue": "Whirling motion Todd Murphy puts on a cricket ball, hoping for Boxing Day selection",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

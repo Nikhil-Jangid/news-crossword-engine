@@ -1,0 +1,856 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-27",
+    "grid": [
+      "#FENCE###",
+      "##U#H####",
+      "HORSE#G##",
+      "##O#L#O##",
+      "VISAS#D##",
+      "##T#E#D##",
+      "#FARAGE##",
+      "##R###S##",
+      "####SESKO"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "FENCE",
+        "clue": "Barrier around a garden, or what a cricketer's angrily flung bat rebounded off",
+        "topic": "sports",
+        "source": {
+          "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "EUROSTAR",
+        "clue": "Travel company targeted by hackers days before Christmas, around when Vodafone was breached",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "CHELSEA",
+        "clue": "Club whose fans loudly booed their own Wesley Fofana over an unpermitted interview",
+        "topic": "sports",
+        "source": {
+          "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+          "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "HORSE",
+        "clue": "Animal that pulls a carriage, barely visible in the BBC's gloomy Dickens drama",
+        "topic": "entertainment",
+        "source": {
+          "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "GODDESS",
+        "clue": "Female deity, such as Durga, at the centre of a cut Bollywood scene",
+        "topic": "entertainment",
+        "source": {
+          "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+          "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "VISAS",
+        "clue": "Travellers' entry permits; Britain refused Albanians 35% of theirs, but Serbians only 5%",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Citing migrant crime is no way to justify banning Albanians from UK visas",
+          "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "FARAGE",
+        "clue": "Politician who once made a show of handing in petitions at Downing Street",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+          "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 5,
+        "answer": "SESKO",
+        "clue": "Injured striker Manchester United await while seeking another centre-forward in January",
+        "topic": "sports",
+        "source": {
+          "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack",
+          "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SESKO"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "FENCE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "7A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": "EUROSTAR"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "Start an open word's clue with a plain general description that works without the story, then add the story detail. It may briefly suggest two or three words, but should not be a full textbook definition.",
+      "In an open word's clue, avoid puns, obscure phrases and specialist or slang uses of the word. If the story part could confuse an outsider, use a simpler detail.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym, wordplay or full definition that lets outsiders solve it.",
+      "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "Test each topic clue by covering the story part. For an open word, the rest should lead about two in three outsiders to the one right answer. For a fan word, the rest should leave many possible answers.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "SESKO"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "FENCE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "7A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": "EUROSTAR"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "8A",
+            "guess": "SESKO"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "1A",
+            "guess": "FENCE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "2D",
+            "guess": "EUROSTAR"
+          },
+          {
+            "word": "1A",
+            "guess": "HEDGE"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "8A",
+            "guess": "SESKO"
+          },
+          {
+            "word": "1A",
+            "guess": "FENCE"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": "EUROSTAR"
+          },
+          {
+            "word": "3D",
+            "guess": "CHELSEA"
+          },
+          {
+            "word": "6A",
+            "guess": "VISAS"
+          },
+          {
+            "word": "1A",
+            "guess": "FENCE"
+          },
+          {
+            "word": "4A",
+            "guess": "HORSE"
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "GODDESS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 3.67,
+      "current_affairs_fan": 6.0
+    },
+    "official_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 0,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 1.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 0.17
+      },
+      "entertainment": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 0.83
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "FENCE",
+        "clue": "Barrier around a garden, or what a cricketer's angrily flung bat rebounded off",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [
+            "HEDGE"
+          ],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [
+            "HEDGE"
+          ],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "EUROSTAR",
+        "clue": "Travel company targeted by hackers days before Christmas, around when Vodafone was breached",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CHELSEA",
+        "clue": "Club whose fans loudly booed their own Wesley Fofana over an unpermitted interview",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "HORSE",
+        "clue": "Animal that pulls a carriage, barely visible in the BBC's gloomy Dickens drama",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GODDESS",
+        "clue": "Female deity, such as Durga, at the centre of a cut Bollywood scene",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "VISAS",
+        "clue": "Travellers' entry permits; Britain refused Albanians 35% of theirs, but Serbians only 5%",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "FARAGE",
+        "clue": "Politician who once made a show of handing in petitions at Downing Street",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SESKO",
+        "clue": "Injured striker Manchester United await while seeking another centre-forward in January",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "strategy": {
+    "version": 2,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each topic bucket, pair one open word that outsiders can work out with one fan word that mainly rewards readers of that article. Never make both open or both fan-only.",
+      "For the open word, choose an everyday noun or widely known term and include a clear general definition alongside the story detail.",
+      "For the fan word, rest the clue on a detail from the article and keep the general hint light, so outsiders solve it only occasionally.",
+      "For sports, never use two names of people, clubs or club cities. At least one answer must be an ordinary word that someone who ignores sport would know.",
+      "For current affairs fan words, well-known places or objects with a fair general hint work well, because outsiders solve them some of the time.",
+      "Avoid world-famous entertainment answers that the definition alone gives away.",
+      "Keep each clue to one unambiguous answer, with the story detail and the definition pointing to the same word.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "In both rounds every reader solved 100% of headline words and 100% of their own topic's words. Scores therefore depend on how many words each reader gets for free, plus how guessable the off-topic words are.\n\nRound 2's 2/1/3/2 mix gave the entertainment fan 5 certain words and the sports fan only 3. That explains most of the 7.33 vs 4.67 split. The entertainment fan also solved the only sports word and 67% of current affairs.\n\nRound 1's even mix was fairer. It failed for the entertainment fan (4.33) because both sports answers, a club city and a manager's surname, were pure fan knowledge that no outsider solved. Its level 3 entertainment clues were also easy for outsiders (67-83%).\n\nOff-topic words split by type:\n- Everyday words with a plain definition (MUSEUM, TANKER, BASEMENT) were solved by nearly everyone.\n- Words resting on a name or story detail (EMERY, LEICESTER, CELLIST, NETBALL) were solved only by fans.\n- Place names with a general hint (PALERMO, SHANGHAI) fell in between.\n\nNo wrong guesses were recorded, so outsiders seem to leave blanks when a clue gives them no way in. The sports fan gave up once in round 2, but no words went unreached, so long runs of misses are a minor risk so far. With three plays per word, single-word rates are noisy, but the bucket pattern held in both rounds.",
+    "changes": [
+      "mix sports: 1 -> 2",
+      "mix entertainment: 3 -> 2",
+      "lesson added: In each topic bucket, pair one open word that outsiders can work out with one fan word that mainly rewards readers of that article. Never make both open or both fan-only.",
+      "lesson added: For the open word, choose an everyday noun or widely known term and include a clear general definition alongside the story detail.",
+      "lesson added: For the fan word, rest the clue on a detail from the article and keep the general hint light, so outsiders solve it only occasionally.",
+      "lesson added: For sports, never use two names of people, clubs or club cities. At least one answer must be an ordinary word that someone who ignores sport would know.",
+      "lesson added: For current affairs fan words, well-known places or objects with a fair general hint work well, because outsiders solve them some of the time.",
+      "lesson added: Avoid world-famous entertainment answers that the definition alone gives away.",
+      "lesson added: Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row.",
+      "lesson dropped: For sports words, prefer everyday words or widely known places and terms over surnames of managers or players, which non-fans cannot work out.",
+      "lesson dropped: Give every sports and current affairs clue one general hint that a reader who skipped the article could reason from, not just a story detail.",
+      "lesson dropped: For entertainment words, lean on a detail from the article and keep the general definition light, so fans solve them and others only sometimes do.",
+      "lesson dropped: Avoid world-famous entertainment answers that anyone can get from the definition alone.",
+      "lesson dropped: Within each topic bucket with two or more words, vary the reach: one that outsiders could work out and one that mainly rewards readers of the article.",
+      "lesson dropped: Spread hard off-topic words through the puzzle and place headline words between them, so no reader faces a long run of misses."
+    ],
+    "expected_effect": "Moving one word from entertainment to sports gives every reader 4 near-certain words (2 headline, 2 own topic) and 4 off-topic words, of which they need about 1.5. One open and one fan word per topic should supply roughly that.\n\n- sports_fan: up from 4.67 to about 5.5. They gain an own-topic word and face one fewer hard entertainment word.\n- entertainment_fan: down from 7.33 to about 5.7. They lose an own-topic word and gain a sports word that may be fan-only. The open sports word should prevent a repeat of round 1's 4.33.\n- current_affairs_fan: about 5.7, close to the current 6.0. Keeping entertainment at level 4 offsets the easier sports word.\n\nThe main risk is open words being solved by everyone while fan words also leak, which would push scores just above 6. If that happens, the next step is to raise current affairs or sports difficulty by one."
+  }
+}

@@ -7,7 +7,7 @@ from engine import creator, learn, news, player
 
 ROOT = Path(__file__).resolve().parent
 TRAIN = ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-FINAL = ["2026-12-26", "2026-12-27", "2026-12-30"]
+FINAL = ["2026-12-26", "2026-12-27", "2026-12-31"]
 PLAYS = 3  # independent plays per puzzle; the first is the official one
 
 
@@ -23,7 +23,10 @@ def read(path):
 def puzzle_round(puzzle_id, day, strategy, path):
     """Create one puzzle, play it, save everything. Reused as-is if it already exists."""
     if path.exists():
-        return read(path)
+        done = read(path)
+        if done["puzzle"]["news_date"] != day:
+            raise RuntimeError(f"{path} holds {done['puzzle']['news_date']}, not {day}. Move it away first.")
+        return done
     articles = news.load(day)
     by_id = {a["id"]: a for a in articles}
     print(f"  {puzzle_id}: creating from {day}", flush=True)

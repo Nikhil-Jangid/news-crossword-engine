@@ -1,0 +1,6 @@
+  baseline-2: creating from 2026-12-27
+  baseline-3: creating from 2026-12-30
+  baseline-1: creating from 2026-12-26
+  baseline-1: average solved {'sports_fan': 6.0, 'entertainment_fan': 5.33, 'current_affairs_fan': 4.33}
+  baseline-2: average solved {'sports_fan': 7.0, 'entertainment_fan': 5.0, 'current_affairs_fan': 5.0}
+  baseline-3: average solved {'sports_fan': 4.0, 'entertainment_fan': 7.0, 'current_affairs_fan': 7.0}

@@ -1,0 +1,25 @@
+{
+  "version": 5,
+  "mix": {
+    "headline": 2,
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "difficulty": {
+    "headline": 4,
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3
+  },
+  "lessons": [
+    "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+    "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+    "Start an open word's clue with a plain general description that works without the story, then add the story detail. It may briefly suggest two or three words, but should not be a full textbook definition.",
+    "In an open word's clue, avoid puns, obscure phrases and specialist or slang uses of the word. If the story part could confuse an outsider, use a simpler detail.",
+    "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym, wordplay or full definition that lets outsiders solve it.",
+    "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+    "Test each topic clue by covering the story part. For an open word, the rest should lead about two in three outsiders to the one right answer. For a fan word, the rest should leave many possible answers.",
+    "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+  ]
+}

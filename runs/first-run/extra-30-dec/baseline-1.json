@@ -1,0 +1,835 @@
+{
+  "puzzle": {
+    "puzzle_id": "baseline-3",
+    "news_date": "2026-12-30",
+    "grid": [
+      "##CRUZ###",
+      "##U####R#",
+      "##BURNHAM",
+      "##A####S#",
+      "###Q###H#",
+      "##CARDIFF",
+      "###T#U#O#",
+      "##RATNER#",
+      "###R#E#D#"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "CRUZ",
+        "clue": "Penélope ___, glamorous upstairs neighbour to Seth Rogen's character in The Invite",
+        "topic": "entertainment",
+        "source": {
+          "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+          "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "CUBA",
+        "clue": "Island 90 miles from Key West whose shipyard was bombed by US jets",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "RASHFORD",
+        "clue": "Marcus, Manchester United forward who scored after two minutes to help sink Sunderland",
+        "topic": "sports",
+        "source": {
+          "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+          "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "BURNHAM",
+        "clue": "Prime minister Andy, who said the UK couldn't support Trump's Havana strikes",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 5,
+        "col": 4,
+        "answer": "QATAR",
+        "clue": "Gulf host of the 2022 World Cup, where referee Kathryn Nesbitt made history",
+        "topic": "sports",
+        "source": {
+          "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+          "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "CARDIFF",
+        "clue": "Welsh capital whose club is the boyhood team of Bristol City's new boss",
+        "topic": "sports",
+        "source": {
+          "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+          "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 6,
+        "answer": "DUNE",
+        "clue": "Sci-fi franchise joining the Avengers in rounding off UK cinema's £1bn year",
+        "topic": "entertainment",
+        "source": {
+          "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+          "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+          "published_date": "2026-12-30"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "RATNER",
+        "clue": "Gerald, jewellery boss whose 1991 \"total crap\" joke is recalled amid Gucci's gaffe",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+          "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+          "published_date": "2026-12-30"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "6D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "7A",
+            "guess": "RATNER"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "strategy": {
+    "version": 0,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": []
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "6D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "7A",
+            "guess": "RATNER"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": "RATNER"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "6D",
+            "guess": "DUNE"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CUBA"
+          },
+          {
+            "word": "3A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "1A",
+            "guess": "CRUZ"
+          },
+          {
+            "word": "4D",
+            "guess": "QATAR"
+          },
+          {
+            "word": "7A",
+            "guess": "RATNER"
+          },
+          {
+            "word": "5A",
+            "guess": "CARDIFF"
+          },
+          {
+            "word": "2D",
+            "guess": "RASHFORD"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 7.0,
+      "current_affairs_fan": 7.0
+    },
+    "official_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "gave_up": {
+      "sports_fan": 3,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 3.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.5
+      },
+      "current_affairs": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 0.5,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "CRUZ",
+        "clue": "Penélope ___, glamorous upstairs neighbour to Seth Rogen's character in The Invite",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CUBA",
+        "clue": "Island 90 miles from Key West whose shipyard was bombed by US jets",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RASHFORD",
+        "clue": "Marcus, Manchester United forward who scored after two minutes to help sink Sunderland",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BURNHAM",
+        "clue": "Prime minister Andy, who said the UK couldn't support Trump's Havana strikes",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 2
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "QATAR",
+        "clue": "Gulf host of the 2022 World Cup, where referee Kathryn Nesbitt made history",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CARDIFF",
+        "clue": "Welsh capital whose club is the boyhood team of Bristol City's new boss",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DUNE",
+        "clue": "Sci-fi franchise joining the Avengers in rounding off UK cinema's £1bn year",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "RATNER",
+        "clue": "Gerald, jewellery boss whose 1991 \"total crap\" joke is recalled amid Gucci's gaffe",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

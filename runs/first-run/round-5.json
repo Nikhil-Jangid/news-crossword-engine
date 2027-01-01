@@ -1,0 +1,852 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-25",
+    "grid": [
+      "####PIANO",
+      "####E#N##",
+      "##M#A#T##",
+      "#DARNOLD#",
+      "O#Y#U#E##",
+      "R#F#T#R##",
+      "GLASSES##",
+      "A#I######",
+      "N#ROOT###"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 5,
+        "answer": "PIANO",
+        "clue": "Instrument behind the lovelorn ballads on Ana Roxanne's album Poem 1",
+        "topic": "entertainment",
+        "source": {
+          "title": "The 10 best experimental albums of 2026",
+          "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "PEANUTS",
+        "clue": "Bar snacks, or the paltry sums De Zerbi says title winners don't spend",
+        "topic": "sports",
+        "source": {
+          "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+          "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "ANTLERS",
+        "clue": "Reindeer headgear; a TV reviewer pictures Richard Curtis chuckling in a novelty pair",
+        "topic": "entertainment",
+        "source": {
+          "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "MAYFAIR",
+        "clue": "Exclusive London district, springlike in name, where most homes now sell below asking price",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "answer": "DARNOLD",
+        "clue": "Seattle quarterback, sacked nine times in November's horror loss, now on three straight wins",
+        "topic": "sports",
+        "source": {
+          "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 1,
+        "answer": "ORGAN",
+        "clue": "Heart or liver, say, whose \"recital\" is a lengthy reply about one's health",
+        "topic": "current_affairs",
+        "source": {
+          "title": "OpenAI’s rogue model must do better, just like me",
+          "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "GLASSES",
+        "clue": "Smart pairs that can film at a glance leave 60% of Britons uncomfortable",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+          "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "ROOT",
+        "clue": "England cricketer wanting a \"fluid\" side, though his name suggests staying firmly planted",
+        "topic": "sports",
+        "source": {
+          "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "4A",
+            "guess": "DARNOLD"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "PIANO"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "MAYFAIR"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "version": 4,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "For an open word, always include a real general hint that works without the story. Make it a fair description that could briefly suggest two or three words, not a full textbook definition that gives the answer at once.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "Test each topic clue by covering the story part. For an open word, the rest should lead most people to the answer after some thought. For a fan word, the rest should leave many possible answers.",
+      "Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "4A",
+            "guess": "DARNOLD"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "PIANO"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "MAYFAIR"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "DARNOLD"
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "1A",
+            "guess": "PIANO"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "3D",
+            "guess": "MAYFAIR"
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "4A",
+            "guess": "DARNOLD"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "1A",
+            "guess": "PIANO"
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "1A",
+            "guess": "PIANO"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "GLASSES"
+          },
+          {
+            "word": "5D",
+            "guess": "ORGAN"
+          },
+          {
+            "word": "7A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "3D",
+            "guess": "MAYFAIR"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "ANTLERS"
+          },
+          {
+            "word": "1D",
+            "guess": "PEANUTS"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 6.0,
+      "entertainment_fan": 4.67,
+      "current_affairs_fan": 5.33
+    },
+    "official_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": 1,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 0.33,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.33,
+        "current_affairs_fan": 0.33
+      },
+      "entertainment": {
+        "sports_fan": 0.67,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.33
+      },
+      "current_affairs": {
+        "sports_fan": 0.33,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "PIANO",
+        "clue": "Instrument behind the lovelorn ballads on Ana Roxanne's album Poem 1",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "PEANUTS",
+        "clue": "Bar snacks, or the paltry sums De Zerbi says title winners don't spend",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ANTLERS",
+        "clue": "Reindeer headgear; a TV reviewer pictures Richard Curtis chuckling in a novelty pair",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MAYFAIR",
+        "clue": "Exclusive London district, springlike in name, where most homes now sell below asking price",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DARNOLD",
+        "clue": "Seattle quarterback, sacked nine times in November's horror loss, now on three straight wins",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ORGAN",
+        "clue": "Heart or liver, say, whose \"recital\" is a lengthy reply about one's health",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "GLASSES",
+        "clue": "Smart pairs that can film at a glance leave 60% of Britons uncomfortable",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "ROOT",
+        "clue": "England cricketer wanting a \"fluid\" side, though his name suggests staying firmly planted",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

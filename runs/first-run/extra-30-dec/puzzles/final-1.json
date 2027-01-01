@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "IPSWICH##",
+    "#O#I####W",
+    "#PALACE#H",
+    "#P#D####I",
+    "FIREWORKS",
+    "#E####A#T",
+    "#S####F#L",
+    "###NORTJE",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "IPSWICH",
+      "clue": "Football club beaten as Caicedo struck twice, with caretaker Aluko still in charge",
+      "topic": "sports",
+      "source": {
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "POPPIES",
+      "clue": "Red flowers worn for remembrance, mentioned in a row over BBC badge-blurring",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "WILDE",
+      "clue": "Actress whose screen pairing with Seth Rogen puzzled Joyce Carol Oates",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "WHISTLE",
+      "clue": "Referee blows this; Kathryn Nesbitt's generation challenged preconceptions about who wears one",
+      "topic": "sports",
+      "source": {
+        "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+        "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PALACE",
+      "clue": "Grand royal residence; newly honoured Goldie once took his mother to one",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "FIREWORKS",
+      "clue": "Sydney needs over nine tonnes of these, plus 30km of cabling, for celebrations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/31/whats-on-for-new-years-eve-nye-2026-australia-fireworks-concerts-family-kids-transport",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "RAFT",
+      "clue": "Simple flat boat; an inflatable one rescued coffee shop staff in California's floods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "NORTJE",
+      "clue": "Bowler who took eight wickets against England, yet needs careful handling over injuries",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NORTJE"
+        },
+        {
+          "word": "6A",
+          "guess": "FIREWORKS"
+        },
+        {
+          "word": "4D",
+          "guess": "WHISTLE"
+        },
+        {
+          "word": "1A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "2D",
+          "guess": "POPPIES"
+        },
+        {
+          "word": "5A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "7D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "FIREWORKS"
+        },
+        {
+          "word": "7D",
+          "guess": "RAFT"
+        },
+        {
+          "word": "2D",
+          "guess": "POPPIES"
+        },
+        {
+          "word": "3D",
+          "guess": "WILDE"
+        },
+        {
+          "word": "4D",
+          "guess": "WHISTLE"
+        },
+        {
+          "word": "5A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "1A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "FIREWORKS"
+        },
+        {
+          "word": "5A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2D",
+          "guess": "POPPIES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "WHISTLE"
+        },
+        {
+          "word": "1A",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-24",
+    "grid": [
+      "#P###C###",
+      "#O#SALIBA",
+      "#S###U#I#",
+      "#T#BOEING",
+      "#C#R###F#",
+      "FARAGE#A#",
+      "#R#Z###C#",
+      "#DRIZZLE#",
+      "###L#####"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "POSTCARD",
+        "clue": "Gabriel's romantic message from Greece, hosed away by a neighbour in Emily's final season",
+        "topic": "entertainment",
+        "source": {
+          "title": "Emily in Paris final season review – watching this is an absolute chore",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "CLUE",
+        "clue": "1985 whodunnit sent to cinemas with three different endings, long before Marvel's credits muddle",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+          "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 4,
+        "answer": "SALIBA",
+        "clue": "French defender whose back injury left Arsenal's high line short of recovery speed",
+        "topic": "sports",
+        "source": {
+          "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+          "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "BINFACE",
+        "clue": "Count who collected 9,455 votes in the Clacton byelection",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Thursday briefing: How much of 2026 do you remember? Try our quiz",
+          "url": "https://www.theguardian.com/world/2026/dec/24/thursday-briefing-how-much-of-2026-do-you-remember-try-our-quiz",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "answer": "BOEING",
+        "clue": "Maker of the jet proposed as lobby decor for Trump's Miami tower",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "answer": "BRAZIL",
+        "clue": "Kolkata visitors who won 4-0 in October and are still awaiting payment",
+        "topic": "sports",
+        "source": {
+          "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+          "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "FARAGE",
+        "clue": "Clacton politician who told a podcast that tax authorities were \"all over\" him",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+          "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 2,
+        "answer": "DRIZZLE",
+        "clue": "Light rain that interrupted England's Christmas Eve training at Centurion",
+        "topic": "sports",
+        "source": {
+          "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "3A",
+            "guess": "SALIBA"
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "POSTCARD"
+          },
+          {
+            "word": "2D",
+            "guess": "CLUE"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "BINFACE"
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "strategy": {
+    "version": 3,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 4
+    },
+    "lessons": [
+      "In sports and entertainment, pair one open word that outsiders can work out with one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "In current affairs, make both answers middling: a recognisable place, object or term that an outsider would get less than half the time. Avoid school-level general knowledge and words the definition gives away.",
+      "For an open word, use an everyday noun with a fair general hint. In sports give a clear definition; in entertainment keep the hint partial, so outsiders have to think.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "For sports, never use two names of people, clubs, venues or club cities. One answer must be an ordinary word that someone who ignores sport would know.",
+      "Before accepting a topic clue, cover the story part. If the remaining definition alone gives the answer, use it only as an open word; otherwise loosen the definition.",
+      "Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word.",
+      "Never place two fan or middling words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "3A",
+            "guess": "SALIBA"
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "POSTCARD"
+          },
+          {
+            "word": "2D",
+            "guess": "CLUE"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "BINFACE"
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "SALIBA"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "CLUE"
+          },
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "1D",
+            "guess": "POSTCARD"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "BINFACE"
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "3A",
+            "guess": "SALIBA"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "2D",
+            "guess": "CLUE"
+          },
+          {
+            "word": "1D",
+            "guess": "POSTCARD"
+          },
+          {
+            "word": "7A",
+            "guess": "DRIZZLE"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "FARAGE"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "BOEING"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "BINFACE"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": "BRAZIL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 4.33,
+      "entertainment_fan": 4.33,
+      "current_affairs_fan": 4.33
+    },
+    "official_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": 2,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 2.0,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.83,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 0.33,
+        "current_affairs_fan": 0.17
+      },
+      "entertainment": {
+        "sports_fan": 0.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.0
+      },
+      "current_affairs": {
+        "sports_fan": 0.17,
+        "entertainment_fan": 0.0,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "POSTCARD",
+        "clue": "Gabriel's romantic message from Greece, hosed away by a neighbour in Emily's final season",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 1
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CLUE",
+        "clue": "1985 whodunnit sent to cinemas with three different endings, long before Marvel's credits muddle",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SALIBA",
+        "clue": "French defender whose back injury left Arsenal's high line short of recovery speed",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BINFACE",
+        "clue": "Count who collected 9,455 votes in the Clacton byelection",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BOEING",
+        "clue": "Maker of the jet proposed as lobby decor for Trump's Miami tower",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BRAZIL",
+        "clue": "Kolkata visitors who won 4-0 in October and are still awaiting payment",
+        "bucket": "headline",
+        "topic": "sports",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 1
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "FARAGE",
+        "clue": "Clacton politician who told a podcast that tax authorities were \"all over\" him",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 4,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "DRIZZLE",
+        "clue": "Light rain that interrupted England's Christmas Eve training at Centurion",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

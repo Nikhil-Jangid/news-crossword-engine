@@ -1,0 +1,851 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-22",
+    "grid": [
+      "#MAIL####",
+      "#U#####B#",
+      "#SHANGHAI",
+      "#E##E##S#",
+      "#U##TIDES",
+      "#M##B##M#",
+      "###TANKER",
+      "####L##N#",
+      "#CELLIST#"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "MAIL",
+        "clue": "Post that some households waited five weeks for, prompting MPs to summon bosses",
+        "topic": "current_affairs",
+        "source": {
+          "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+          "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "MUSEUM",
+        "clue": "Place for exhibits, like the open-air one where Jude Bellingham received Dudley's freedom",
+        "topic": "sports",
+        "source": {
+          "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+          "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "BASEMENT",
+        "clue": "Lowest level of Mom's house, and a poor hiding place for Jumanji's console",
+        "topic": "entertainment",
+        "source": {
+          "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+          "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "answer": "SHANGHAI",
+        "clue": "Chinese megacity from which Ford's boss imported an electric Xiaomi he hated returning",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+          "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "NETBALL",
+        "clue": "Seven-a-side court game Pandora plays in Sue Townsend's Adrian Mole book",
+        "topic": "entertainment",
+        "source": {
+          "title": "The Secret Diary of Adrian Mole Aged 13 ¾ review – maybe this TV version should never have happened",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 5,
+        "answer": "TIDES",
+        "clue": "Sun and moon pull these; California's \"king\" ones threaten Christmas flooding",
+        "topic": "current_affairs",
+        "source": {
+          "title": "California faces more destructive king tides, peaking over holiday weekend",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "answer": "TANKER",
+        "clue": "Oil-carrying ship, like the one reportedly ablaze in the strait of Hormuz",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "published_date": "2026-12-22"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "CELLIST",
+        "clue": "Tomeka Reid, for one, bowing her way through \"Dance! Skip! Hop!\"",
+        "topic": "entertainment",
+        "source": {
+          "title": "The 10 best jazz albums of 2026",
+          "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+          "published_date": "2026-12-22"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "7A",
+            "guess": "CELLIST"
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "4D",
+            "guess": "NETBALL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "strategy": {
+    "version": 1,
+    "mix": {
+      "headline": 2,
+      "sports": 1,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 3,
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "For sports words, prefer everyday words or widely known places and terms over surnames of managers or players, which non-fans cannot work out.",
+      "Give every sports and current affairs clue one general hint that a reader who skipped the article could reason from, not just a story detail.",
+      "For entertainment words, lean on a detail from the article and keep the general definition light, so fans solve them and others only sometimes do.",
+      "Avoid world-famous entertainment answers that anyone can get from the definition alone.",
+      "Within each topic bucket with two or more words, vary the reach: one that outsiders could work out and one that mainly rewards readers of the article.",
+      "Keep each clue to one unambiguous answer, with the story detail and the definition pointing to the same word.",
+      "Spread hard off-topic words through the puzzle and place headline words between them, so no reader faces a long run of misses."
+    ]
+  },
+  "all_plays": [
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "7A",
+            "guess": "CELLIST"
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "4D",
+            "guess": "NETBALL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "4D",
+            "guess": "NETBALL"
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "7A",
+            "guess": "CELLIST"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ],
+    [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "7A",
+            "guess": "CELLIST"
+          },
+          {
+            "word": "4D",
+            "guess": "NETBALL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "TIDES"
+          },
+          {
+            "word": "1A",
+            "guess": "MAIL"
+          },
+          {
+            "word": "6A",
+            "guess": "TANKER"
+          },
+          {
+            "word": "1D",
+            "guess": "MUSEUM"
+          },
+          {
+            "word": "3A",
+            "guess": "SHANGHAI"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "BASEMENT"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  ],
+  "summary": {
+    "average_solved": {
+      "sports_fan": 4.67,
+      "entertainment_fan": 7.33,
+      "current_affairs_fan": 6.0
+    },
+    "official_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": 1,
+      "entertainment_fan": 0,
+      "current_affairs_fan": 0
+    },
+    "distance_from_target": 1.67,
+    "solve_rate_by_bucket": {
+      "headline": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "sports": {
+        "sports_fan": 1.0,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 1.0
+      },
+      "entertainment": {
+        "sports_fan": 0.22,
+        "entertainment_fan": 1.0,
+        "current_affairs_fan": 0.33
+      },
+      "current_affairs": {
+        "sports_fan": 0.5,
+        "entertainment_fan": 0.67,
+        "current_affairs_fan": 1.0
+      }
+    },
+    "words": [
+      {
+        "answer": "MAIL",
+        "clue": "Post that some households waited five weeks for, prompting MPs to summon bosses",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "MUSEUM",
+        "clue": "Place for exhibits, like the open-air one where Jude Bellingham received Dudley's freedom",
+        "bucket": "sports",
+        "topic": "sports",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "BASEMENT",
+        "clue": "Lowest level of Mom's house, and a poor hiding place for Jumanji's console",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "2/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "SHANGHAI",
+        "clue": "Chinese megacity from which Ford's boss imported an electric Xiaomi he hated returning",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "1/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "NETBALL",
+        "clue": "Seven-a-side court game Pandora plays in Sue Townsend's Adrian Mole book",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "TIDES",
+        "clue": "Sun and moon pull these; California's \"king\" ones threaten Christmas flooding",
+        "bucket": "headline",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "TANKER",
+        "clue": "Oil-carrying ship, like the one reportedly ablaze in the strait of Hormuz",
+        "bucket": "current_affairs",
+        "topic": "current_affairs",
+        "level": 3,
+        "sports_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      },
+      {
+        "answer": "CELLIST",
+        "clue": "Tomeka Reid, for one, bowing her way through \"Dance! Skip! Hop!\"",
+        "bucket": "entertainment",
+        "topic": "entertainment",
+        "level": 4,
+        "sports_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "entertainment_fan": {
+          "solved": "3/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        },
+        "current_affairs_fan": {
+          "solved": "0/3",
+          "wrong_guesses": [],
+          "never_reached": 0
+        }
+      }
+    ]
+  }
+}

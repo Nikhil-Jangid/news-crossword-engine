@@ -1,5 +1,6 @@
 """One day's news from the Guardian Open Platform, cached in data/."""
 import json, os, random, re, urllib.parse, urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,6 +40,8 @@ def load(day):
     cache = ROOT / "data" / f"{day}.json"
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))
+    if day >= datetime.now(timezone.utc).date().isoformat():
+        raise RuntimeError(f"{day} is not over yet (UTC), so its news is incomplete. Try again tomorrow.")
     rng, articles = random.Random(day), []
     for topic, sections in SECTIONS.items():
         q = urllib.parse.urlencode({

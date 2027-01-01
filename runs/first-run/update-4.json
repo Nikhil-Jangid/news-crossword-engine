@@ -1,0 +1,47 @@
+{
+  "strategy": {
+    "version": 4,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "For an open word, always include a real general hint that works without the story. Make it a fair description that could briefly suggest two or three words, not a full textbook definition that gives the answer at once.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "Test each topic clue by covering the story part. For an open word, the rest should lead most people to the answer after some thought. For a fan word, the rest should leave many possible answers.",
+      "Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "Every reader reliably gets about 4 words: 2 headline words (solve rate 0.83-1.0 every round, even at level 4) and 2 from their own topic (1.0 every round). The score therefore depends on the 4 off-topic words, where each reader needs about 1.5.\n\nRound 4 was too hard, with all three readers at 4.33, because off-topic solving collapsed:\n- Entertainment had no open word. Both clues rested on story or film details, so outsiders scored 0.0.\n- Current affairs followed the 'both middling' rule at level 4. It produced two fan-only words, a niche name and a company with no general hint, and outsiders scored 0.0-0.17.\n- Only the plain weather word in sports gave outsiders a chance (1/3 to 2/3). The player surname gave them none.\n- These runs of misses also made the sports fan give up twice and the entertainment fan once.\n\nRound 3 was too easy for the opposite reason. Both current affairs words were open, with full textbook definitions, and so was one word in each of the other topics.\n\nAcross all rounds, outsiders almost always solve a common noun with a full definition. They almost never solve names, or detail-only clues without a definition. The number of open words matters more than the clue level. Two open words outside each reader's topic, solved about 70-80% of the time, would put everyone near 5.5. That means exactly one open and one fan word in each topic bucket, including current affairs.",
+    "changes": [
+      "difficulty entertainment: 4 -> 3",
+      "difficulty current_affairs: 4 -> 3",
+      "lesson added: In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "lesson added: An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "lesson added: For an open word, always include a real general hint that works without the story. Make it a fair description that could briefly suggest two or three words, not a full textbook definition that gives the answer at once.",
+      "lesson added: Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "lesson added: Test each topic clue by covering the story part. For an open word, the rest should lead most people to the answer after some thought. For a fan word, the rest should leave many possible answers.",
+      "lesson added: Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row.",
+      "lesson dropped: In sports and entertainment, pair one open word that outsiders can work out with one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "lesson dropped: In current affairs, make both answers middling: a recognisable place, object or term that an outsider would get less than half the time. Avoid school-level general knowledge and words the definition gives away.",
+      "lesson dropped: For an open word, use an everyday noun with a fair general hint. In sports give a clear definition; in entertainment keep the hint partial, so outsiders have to think.",
+      "lesson dropped: For sports, never use two names of people, clubs, venues or club cities. One answer must be an ordinary word that someone who ignores sport would know.",
+      "lesson dropped: Before accepting a topic clue, cover the story part. If the remaining definition alone gives the answer, use it only as an open word; otherwise loosen the definition.",
+      "lesson dropped: Never place two fan or middling words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ],
+    "expected_effect": "Each reader should keep about 4 sure words (2 headline, 2 own topic), then solve about 1.4-1.6 of the 2 off-topic open words and 0-0.2 of the 2 off-topic fan words.\n\nPredicted averages:\n- sports_fan: about 5.5, up from 4.33. Entertainment and current affairs each now offer one gettable word, and shorter runs of misses should mean few or no early exits.\n- entertainment_fan: about 5.4, up from 4.33. The gain comes mainly from an open current affairs word, with the sports open word solved about as often as before or slightly more.\n- current_affairs_fan: about 5.5, up from 4.33. The gain comes from an open entertainment word and a slightly clearer sports open word.\n\nThe main risk is open clues that are too plain. If outsiders solve them every time, all three readers would land at about 6.0-6.2. If a fan word slips into an open slot, the two readers outside that topic would drop to about 4.7."
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#FENCE###",
+    "##U#H####",
+    "HORSE#G##",
+    "##O#L#O##",
+    "VISAS#D##",
+    "##T#E#D##",
+    "#FARAGE##",
+    "##R###S##",
+    "####SESKO"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "FENCE",
+      "clue": "Barrier around a garden, or what a cricketer's angrily flung bat rebounded off",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "EUROSTAR",
+      "clue": "Travel company targeted by hackers days before Christmas, around when Vodafone was breached",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHELSEA",
+      "clue": "Club whose fans loudly booed their own Wesley Fofana over an unpermitted interview",
+      "topic": "sports",
+      "source": {
+        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "HORSE",
+      "clue": "Animal that pulls a carriage, barely visible in the BBC's gloomy Dickens drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "GODDESS",
+      "clue": "Female deity, such as Durga, at the centre of a cut Bollywood scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "VISAS",
+      "clue": "Travellers' entry permits; Britain refused Albanians 35% of theirs, but Serbians only 5%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Citing migrant crime is no way to justify banning Albanians from UK visas",
+        "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "FARAGE",
+      "clue": "Politician who once made a show of handing in petitions at Downing Street",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+        "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SESKO",
+      "clue": "Injured striker Manchester United await while seeking another centre-forward in January",
+      "topic": "sports",
+      "source": {
+        "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack",
+        "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SESKO"
+        },
+        {
+          "word": "6A",
+          "guess": "VISAS"
+        },
+        {
+          "word": "1A",
+          "guess": "FENCE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "4A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "5D",
+          "guess": "GODDESS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "6A",
+          "guess": "VISAS"
+        },
+        {
+          "word": "1A",
+          "guess": "HEDGE"
+        },
+        {
+          "word": "5D",
+          "guess": "GODDESS"
+        },
+        {
+          "word": "3D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VISAS"
+        },
+        {
+          "word": "7A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "2D",
+          "guess": "EUROSTAR"
+        },
+        {
+          "word": "1A",
+          "guess": "HEDGE"
+        },
+        {
+          "word": "4A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "5D",
+          "guess": "GODDESS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

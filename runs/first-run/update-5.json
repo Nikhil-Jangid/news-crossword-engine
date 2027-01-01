@@ -1,0 +1,41 @@
+{
+  "strategy": {
+    "version": 5,
+    "mix": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "difficulty": {
+      "headline": 4,
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "lessons": [
+      "In each of sports, entertainment and current affairs, choose exactly one open word that outsiders can usually work out and one fan word that only readers of that article should get. Never make both open or both fan-only.",
+      "An open word must be an everyday common noun, never a name, title, brand or place. Someone who ignores that topic must know the word well.",
+      "Start an open word's clue with a plain general description that works without the story, then add the story detail. It may briefly suggest two or three words, but should not be a full textbook definition.",
+      "In an open word's clue, avoid puns, obscure phrases and specialist or slang uses of the word. If the story part could confuse an outsider, use a simpler detail.",
+      "For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym, wordplay or full definition that lets outsiders solve it.",
+      "Use at most one name of a person, club, company, venue or place per topic bucket, and count it as that bucket's fan word.",
+      "Test each topic clue by covering the story part. For an open word, the rest should lead about two in three outsiders to the one right answer. For a fan word, the rest should leave many possible answers.",
+      "Never place two fan words next to each other. Separate them with headline or open words, so no reader faces three likely misses in a row."
+    ]
+  },
+  "why": {
+    "diagnosis": "Round 5 was the closest yet (distance 0.33): sports_fan 6.0, current_affairs_fan 5.33, entertainment_fan 4.67.\n\nThe structure works. Every reader reliably gets about 4 words: 2 headline words (solved almost every time in all rounds, even at level 4) and 2 from their own topic (always 100%). The score then depends on the 4 words from the other two topics, where each reader needs 1 or 2.\n\nFan words behaved as intended. The name and place answers went 0/3 with outsiders, and the instrument clue with only a broad category went 1/3 and 0/3.\n\nOpen words decided the result. Those opening with a plain, familiar description were solved by most outsiders (2/3 to 3/3). The current affairs open word failed for entertainment_fan (0/3) although the answer is an everyday word. Its clue gave two examples and then turned to an unfamiliar phrase, which probably muddied a simple hint. That one word explains most of entertainment_fan's shortfall.\n\nEarlier rounds support this. Two open words in a topic made the puzzle too easy (round 3), and nearly all fan-only words at level 4 made it too hard (round 4, 4.33 for everyone). No wrong guesses were recorded, so the cause of each miss is inferred from solve rates and clue wording. One sports_fan run also gave up in round 5, so spacing out the hard words still matters.",
+    "changes": [
+      "lesson added: Start an open word's clue with a plain general description that works without the story, then add the story detail. It may briefly suggest two or three words, but should not be a full textbook definition.",
+      "lesson added: In an open word's clue, avoid puns, obscure phrases and specialist or slang uses of the word. If the story part could confuse an outsider, use a simpler detail.",
+      "lesson added: For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym, wordplay or full definition that lets outsiders solve it.",
+      "lesson added: Test each topic clue by covering the story part. For an open word, the rest should lead about two in three outsiders to the one right answer. For a fan word, the rest should leave many possible answers.",
+      "lesson dropped: For an open word, always include a real general hint that works without the story. Make it a fair description that could briefly suggest two or three words, not a full textbook definition that gives the answer at once.",
+      "lesson dropped: For a fan word, rest the clue on a specific article detail and give only a broad category as the general hint. Do not add a synonym or full definition that lets outsiders solve it.",
+      "lesson dropped: Test each topic clue by covering the story part. For an open word, the rest should lead most people to the answer after some thought. For a fan word, the rest should leave many possible answers.",
+      "lesson dropped: Keep each clue to one unambiguous answer, with the story detail and the general hint pointing to the same word."
+    ],
+    "expected_effect": "I am keeping the mix and difficulty because round 5 nearly hit the target, and changing levels risks another swing like rounds 3 and 4. The only change is clearer open-word clues.\n\nEach reader should get about 4 words from headlines and their own topic, plus 1 to 1.5 from the two outside open words and an occasional fan word.\n- sports_fan: about 5.6, down slightly from 6.0 and with fewer early exits if fan words are spaced out.\n- entertainment_fan: about 5.3, up from 4.67, mainly from solving the current affairs open word more often.\n- current_affairs_fan: about 5.5, roughly level with 5.33.\n\nThe main risk is open clues becoming too easy, which could push sports_fan just above 6. With only three plays per reader, a swing of about half a word either way would be normal noise."
+  }
+}
